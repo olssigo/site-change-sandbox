@@ -109,7 +109,7 @@ Any other word works too, and gives a scenario nobody has seen yet.
 ## Our own test
 
 We built this to test [Olssigo](https://olssigo.com), which turns a web page into a JSON file of selectors (a "map") and
-rebuilds it when the site changes. The results, failures included, are on [our blog](https://olssigo.com/blog/).
+rebuilds it when the site changes. The results, failures included, are in [this post](https://olssigo.com/blog/we-changed-websites-161-times-to-break-our-own-scraper.html).
 
 The maps from that test are in `olssigo-maps/`, listed in `olssigo-maps/index.json`: the first map of each page
 (`scan.json`) and the ones rebuilt after a change (`29-A2.json` is from minute 29, after change A2), in one folder per
