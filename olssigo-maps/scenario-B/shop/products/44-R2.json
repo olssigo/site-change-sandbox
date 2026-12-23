@@ -1,0 +1,878 @@
+{
+ "meta": {
+  "format": "olssigo-map",
+  "version": 4,
+  "id": "map_692eb004ee6a560abbf819f0e02751ab",
+  "parent": "map_f0395ab57d855c4ca8364d31eeafbacf",
+  "saved_at": "2026-12-22T08:25:25.476Z",
+  "cause": {
+   "kind": "sdk_rescan"
+  },
+  "issued_at": "2026-12-22T08:25:25.334Z",
+  "made_by": {
+   "model": "hana",
+   "version": "1.2"
+  },
+  "sampling": {
+   "total": 36,
+   "inferred": 36,
+   "transferred": 0,
+   "skipped": 0,
+   "truncated": false
+  },
+  "options": {
+   "page_checks": true,
+   "cookie_recheck": false,
+   "save_query": true
+  },
+  "rules": {
+   "small_images": "none",
+   "constant_fields": false,
+   "action_fields": false,
+   "hidden_fields": false
+  },
+  "measured": "full",
+  "made": null,
+  "baseline": {
+   "units": {
+    "set_0": {
+     "record_count": 24,
+     "structure_hash": "05bdf9ad162b",
+     "place": {
+      "x": 300,
+      "y": 2452,
+      "w": 1644,
+      "h": 930,
+      "page_w": 3062,
+      "page_h": 4916
+     },
+     "fields": {
+      "image": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "size": "larger",
+       "same_in_all": false
+      },
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "price": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "rating": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number": {
+       "match_rate": 0.75,
+       "value_rate": 0.75,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     }
+    },
+    "set_1": {
+     "record_count": 12,
+     "structure_hash": "afe4903a6c06",
+     "place": {
+      "x": 300,
+      "y": 590,
+      "w": 734,
+      "h": 1786,
+      "page_w": 3062,
+      "page_h": 4916
+     },
+     "fields": {
+      "image": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "size": "larger",
+       "same_in_all": false
+      },
+      "number": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "price": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "price_2": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "name": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "rating": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "hidden_rate": 1.0,
+       "same_in_all": true,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     },
+     "actions": {
+      "action": {
+       "match_rate": 1.0,
+       "label_hash": "8d9387b13d0d"
+      },
+      "action_2": {
+       "match_rate": 1.0,
+       "label_hash": "31900a398bb9"
+      }
+     },
+     "unrepaired_at": "2026-12-22T08:25:25.476Z"
+    },
+    "set_2": {
+     "record_count": 6,
+     "structure_hash": "8538cc2013fb",
+     "place": {
+      "x": 300,
+      "y": 590,
+      "w": 734,
+      "h": 2038,
+      "page_w": 3062,
+      "page_h": 5168
+     },
+     "fields": {
+      "image": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "size": "larger",
+       "same_in_all": false
+      },
+      "number": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "mid"
+       }
+      },
+      "status": {
+       "match_rate": 0.6667,
+       "value_rate": 0.6667,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "price": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "price_2": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "name": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "rating": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "hidden_rate": 1.0,
+       "same_in_all": true,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "image_2": {
+       "match_rate": 0.8333,
+       "value_rate": 0.0,
+       "size": "larger",
+       "same_in_all": null
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     },
+     "actions": {
+      "action": {
+       "match_rate": 1.0,
+       "label_hash": "8d9387b13d0d"
+      },
+      "action_2": {
+       "match_rate": 1.0,
+       "label_hash": "31900a398bb9"
+      },
+      "action_3": {
+       "match_rate": 1.0,
+       "label_hash": "31900a398bb9"
+      }
+     },
+     "replaces": "14cc4ad36faf.list_1"
+    }
+   }
+  }
+ },
+ "page": {
+  "key": "127.0.0.1:8101/products#5hl66ikr7bge",
+  "url": "http://127.0.0.1:8101/products",
+  "domain": "127.0.0.1:8101",
+  "checked_at": "2026-12-22T07:13:40.065Z",
+  "permission": {
+   "robots": {
+    "state": "allowed",
+    "disallowed": false,
+    "rule": "Allow: /",
+    "crawl_delay": null,
+    "checked_at": "2026-12-22T07:13:40.066Z"
+   },
+   "meta_robots": {
+    "noindex": false,
+    "nofollow": false
+   },
+   "x_robots_tag": {
+    "noindex": false,
+    "nofollow": false
+   }
+  },
+  "fetch": {
+   "status": 200,
+   "js_rendered": false,
+   "method": "raw_html_compare",
+   "raw_elements": 2187,
+   "rendered_elements": 2849,
+   "final_url": "http://127.0.0.1:8101/products",
+   "redirected": false,
+   "charset": "UTF-8"
+  },
+  "identity": {
+   "session": {
+    "required": false,
+    "method": "cookie_check_off"
+   },
+   "viewport": {
+    "width": 1054,
+    "height": 849
+   }
+  },
+  "network": {
+   "antibot": {
+    "detected": false,
+    "vendors": []
+   },
+   "proxy": {
+    "required": null,
+    "country": null,
+    "source": null
+   },
+   "rate": {
+    "delay_ms": null,
+    "source": null
+   }
+  },
+  "units": {
+   "set_0": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [],
+    "grew_on_scroll": false
+   },
+   "set_1": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [],
+    "grew_on_scroll": false
+   },
+   "set_2": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": []
+   }
+  }
+ },
+ "extract": {
+  "lists": [
+   {
+    "list_id": "list_0",
+    "key": "14cc4ad36faf.list_0",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_0",
+      "key": "14cc4ad36faf.set_0",
+      "record_selector": "div.relative.flex.flex-col.gap-1.rounded-lg.bg-white.p-2",
+      "required_kinds": [
+       "title",
+       "link",
+       "image"
+      ],
+      "fields": [
+       {
+        "key": "image",
+        "selector": "img",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "title",
+        "selector": "a:nth-child(2)",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": {
+         "for": 24,
+         "n": 24
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1
+       },
+       {
+        "key": "price",
+        "selector": "span:nth-child(3)",
+        "type": "MONETARY",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "price",
+        "role": "value",
+        "votes": {
+         "for": 24,
+         "n": 24
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 2
+       },
+       {
+        "key": "rating",
+        "selector": "span:nth-child(4)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "rating",
+        "role": "value",
+        "votes": {
+         "for": 18,
+         "n": 24
+        },
+        "margin": 0.9999,
+        "inferred": true,
+        "order": 3
+       },
+       {
+        "key": "number",
+        "selector": "span:nth-child(5)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 18,
+         "n": 18
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 4
+       },
+       {
+        "key": "link",
+        "selector": "a:nth-child(2)",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 1
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   },
+   {
+    "list_id": "list_1",
+    "key": "14cc4ad36faf.list_1",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_1",
+      "key": "14cc4ad36faf.set_1",
+      "record_selector": "li.relative.flex.flex-col.overflow-hidden.rounded-xl.border.bg-white.transition",
+      "required_kinds": [
+       "title",
+       "link",
+       "image"
+      ],
+      "fields": [
+       {
+        "key": "image",
+        "selector": "img.aspect-square.w-full",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "number",
+        "selector": "div:nth-child(1) > span",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1
+       },
+       {
+        "key": "title",
+        "selector": "h3.line-clamp-2.text-sm",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 3
+       },
+       {
+        "key": "price",
+        "selector": "span.font-semibold:nth-child(1)",
+        "type": "MONETARY",
+        "attr": "text",
+        "pair_selector": "span.text-xs.text-gray-500",
+        "is_hidden": false,
+        "subtype": "price",
+        "role": "value",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 4
+       },
+       {
+        "key": "price_2",
+        "selector": "span.font-semibold:nth-child(2)",
+        "type": "MONETARY",
+        "attr": "text",
+        "pair_selector": "span.text-xs.text-gray-500",
+        "is_hidden": false,
+        "subtype": "price",
+        "role": "value",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 5
+       },
+       {
+        "key": "name",
+        "selector": "span.truncate.text-gray-600",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "value",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 6
+       },
+       {
+        "key": "rating",
+        "selector": "div > span.sr-only",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": true,
+        "subtype": "rating",
+        "role": "value",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 7
+       },
+       {
+        "key": "link",
+        "selector": "a.block.no-underline",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 2
+       }
+      ],
+      "headings": [],
+      "actions": [
+       {
+        "key": "action",
+        "selector": "button > span.sr-only",
+        "href_selector": null,
+        "off": false
+       },
+       {
+        "key": "action_2",
+        "selector": "button.inline-flex.items-center",
+        "href_selector": null,
+        "off": false
+       }
+      ],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   },
+   {
+    "list_id": "list_2",
+    "key": "1c7f7f4c9e80.list_2",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_2",
+      "key": "1c7f7f4c9e80.set_2",
+      "record_selector": "section.relative.flex.flex-col.overflow-hidden.rounded-xl.border.bg-white.transition",
+      "required_kinds": [
+       "title",
+       "link",
+       "image"
+      ],
+      "fields": [
+       {
+        "key": "image",
+        "selector": "img.aspect-square.w-full",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0,
+        "prev_key": null
+       },
+       {
+        "key": "number",
+        "selector": "div:nth-child(1) > span",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 6,
+         "n": 6
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1,
+        "prev_key": null
+       },
+       {
+        "key": "title",
+        "selector": "h3.line-clamp-2.text-sm",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": {
+         "for": 6,
+         "n": 6
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 4,
+        "prev_key": null
+       },
+       {
+        "key": "status",
+        "selector": "em.absolute.left-2",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "status",
+        "role": "value",
+        "votes": {
+         "for": 4,
+         "n": 4
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 5,
+        "prev_key": null
+       },
+       {
+        "key": "price",
+        "selector": "span.font-semibold:nth-child(1)",
+        "type": "MONETARY",
+        "attr": "text",
+        "pair_selector": "span.text-xs.text-gray-500",
+        "is_hidden": false,
+        "subtype": "price",
+        "role": "value",
+        "votes": {
+         "for": 6,
+         "n": 6
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 6,
+        "prev_key": null
+       },
+       {
+        "key": "price_2",
+        "selector": "span.font-semibold:nth-child(2)",
+        "type": "MONETARY",
+        "attr": "text",
+        "pair_selector": "span.text-xs.text-gray-500",
+        "is_hidden": false,
+        "subtype": "price",
+        "role": "value",
+        "votes": {
+         "for": 6,
+         "n": 6
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 7,
+        "prev_key": null
+       },
+       {
+        "key": "name",
+        "selector": "span.truncate.text-gray-600",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "value",
+        "votes": {
+         "for": 6,
+         "n": 6
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 8,
+        "prev_key": null
+       },
+       {
+        "key": "rating",
+        "selector": "div > span.sr-only",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": true,
+        "subtype": "rating",
+        "role": "value",
+        "votes": {
+         "for": 6,
+         "n": 6
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 9,
+        "prev_key": null
+       },
+       {
+        "key": "image_2",
+        "selector": "div:nth-child(2)",
+        "type": "IMAGE",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": 1.0,
+        "inferred": true,
+        "order": 2,
+        "prev_key": null
+       },
+       {
+        "key": "link",
+        "selector": "a.block.no-underline",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 3,
+        "prev_key": null
+       }
+      ],
+      "headings": [],
+      "actions": [
+       {
+        "key": "action",
+        "selector": "button > span.sr-only",
+        "href_selector": null,
+        "off": false
+       },
+       {
+        "key": "action_2",
+        "selector": "button.inline-flex.items-center",
+        "href_selector": null,
+        "off": false
+       },
+       {
+        "key": "action_3",
+        "selector": "button.inline-flex.items-center",
+        "href_selector": null,
+        "off": false
+       }
+      ],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   }
+  ],
+  "records": []
+ }
+}

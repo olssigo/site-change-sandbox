@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site Change Sandbox</title>
+<link rel="stylesheet" href="/console.css">
+</head>
+<body class="console">
+<header class="bar">
+  <h1>Site Change Sandbox</h1>
+  <div id="clock" class="clock" aria-live="polite">Loading…</div>
+  <div class="actions">
+    <button id="start" type="button">Start</button>
+    <button id="reset" type="button" class="quiet">Reset</button>
+  </div>
+  <nav><a href="/changelog">Changelog</a> · <a href="/changelog.json">changelog.json</a> · <a href="/state.json">state.json</a></nav>
+</header>
+<section class="timeline-wrap" aria-label="Schedule">
+  <div id="timeline" class="timeline"></div>
+  <div id="legend" class="legend"></div>
+</section>
+<main>
+  <table id="pages" class="pages">
+    <thead></thead>
+    <tbody></tbody>
+  </table>
+</main>
+<script src="/console.js"></script>
+</body>
+</html>

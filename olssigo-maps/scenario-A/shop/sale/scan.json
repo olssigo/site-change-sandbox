@@ -1,0 +1,569 @@
+{
+ "meta": {
+  "format": "olssigo-map",
+  "version": 4,
+  "id": "map_926acd60bd275ed98a85425dd4631286",
+  "parent": null,
+  "saved_at": "2026-12-22T05:33:32.663Z",
+  "cause": {
+   "kind": "extract"
+  },
+  "issued_at": "2026-12-22T05:33:32.480Z",
+  "made_by": {
+   "model": "hana",
+   "version": "1.2"
+  },
+  "sampling": {
+   "total": 34,
+   "inferred": 34,
+   "transferred": 0,
+   "skipped": 0,
+   "truncated": false
+  },
+  "options": {
+   "page_checks": true,
+   "cookie_recheck": false,
+   "save_query": true
+  },
+  "rules": {
+   "small_images": "none",
+   "constant_fields": false,
+   "action_fields": false,
+   "hidden_fields": false
+  },
+  "measured": "full",
+  "made": {
+   "collected_at": "2026-12-22T05:33:27.043Z",
+   "settled": true,
+   "truncated": false,
+   "node_count": 1912
+  },
+  "baseline": {
+   "units": {
+    "set_0": {
+     "record_count": 24,
+     "structure_hash": "05bdf9ad162b",
+     "place": {
+      "x": 300,
+      "y": 2143,
+      "w": 1644,
+      "h": 959,
+      "page_w": 3017,
+      "page_h": 4652
+     },
+     "fields": {
+      "image": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "size": "larger",
+       "same_in_all": false
+      },
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "price": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "rating": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number": {
+       "match_rate": 0.75,
+       "value_rate": 0.75,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     }
+    },
+    "set_1": {
+     "list_count": 1,
+     "record_count": 10,
+     "structure_hash": "8b5bde3197bb",
+     "place": {
+      "x": 300,
+      "y": 590,
+      "w": 719,
+      "h": 1416,
+      "page_w": 3017,
+      "page_h": 4652
+     },
+     "fields": {
+      "image": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "size": "larger",
+       "same_in_all": false
+      },
+      "number": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "price": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "price_2": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "date": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "rating": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "hidden_rate": 1.0,
+       "same_in_all": true,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     },
+     "actions": {
+      "action": {
+       "match_rate": 1.0,
+       "label_hash": "31900a398bb9"
+      }
+     },
+     "paginations": {
+      "0": {
+       "last_linked_page": 5
+      }
+     }
+    }
+   }
+  }
+ },
+ "page": {
+  "key": "127.0.0.1:8101/sale#jrdgdqnopp6u",
+  "url": "http://127.0.0.1:8101/sale",
+  "domain": "127.0.0.1:8101",
+  "checked_at": "2026-12-22T05:33:27.009Z",
+  "permission": {
+   "robots": {
+    "state": "allowed",
+    "disallowed": false,
+    "rule": "Allow: /",
+    "crawl_delay": null,
+    "checked_at": "2026-12-22T05:33:16.870Z"
+   },
+   "meta_robots": {
+    "noindex": false,
+    "nofollow": false
+   },
+   "x_robots_tag": {
+    "noindex": false,
+    "nofollow": false
+   }
+  },
+  "fetch": {
+   "status": 200,
+   "final_url": "http://127.0.0.1:8101/sale",
+   "redirected": false,
+   "charset": "UTF-8",
+   "js_rendered": false,
+   "method": "raw_html_compare",
+   "raw_elements": 2652,
+   "rendered_elements": 2651
+  },
+  "identity": {
+   "viewport": {
+    "width": 1054,
+    "height": 849
+   },
+   "session": {
+    "required": false,
+    "method": "cookie_check_off"
+   }
+  },
+  "network": {
+   "antibot": {
+    "detected": false,
+    "vendors": []
+   },
+   "proxy": {
+    "required": null,
+    "country": null,
+    "source": null
+   },
+   "rate": {
+    "delay_ms": null,
+    "source": null
+   }
+  },
+  "units": {
+   "set_0": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [],
+    "grew_on_scroll": false
+   },
+   "set_1": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [
+     "image"
+    ],
+    "grew_on_scroll": false
+   }
+  }
+ },
+ "extract": {
+  "lists": [
+   {
+    "list_id": "list_0",
+    "key": "4eae895c2dab.list_0",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_0",
+      "key": "4eae895c2dab.set_0",
+      "record_selector": "div.relative.flex.flex-col.gap-1.rounded-lg.bg-white.p-2",
+      "required_kinds": [
+       "title",
+       "link",
+       "image"
+      ],
+      "fields": [
+       {
+        "key": "image",
+        "selector": "img",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "title",
+        "selector": "a:nth-child(2)",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": {
+         "for": 24,
+         "n": 24
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1
+       },
+       {
+        "key": "price",
+        "selector": "span:nth-child(3)",
+        "type": "MONETARY",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "price",
+        "role": "value",
+        "votes": {
+         "for": 24,
+         "n": 24
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 2
+       },
+       {
+        "key": "rating",
+        "selector": "span:nth-child(4)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "rating",
+        "role": "value",
+        "votes": {
+         "for": 18,
+         "n": 24
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 3
+       },
+       {
+        "key": "number",
+        "selector": "span:nth-child(5)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 18,
+         "n": 18
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 4
+       },
+       {
+        "key": "link",
+        "selector": "a:nth-child(2)",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 1
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   },
+   {
+    "list_id": "list_1",
+    "key": "4eae895c2dab.list_1",
+    "list_selector": "main.mx-auto.w-full.max-w-7xl.px-4 > div",
+    "instance_key": null,
+    "block": true,
+    "headers": [],
+    "paginations": [
+     {
+      "selector": "nav.flex.items-center",
+      "relative": true,
+      "soft": false,
+      "kind": "numbered",
+      "links_selector": "nav.flex.items-center a[href]",
+      "url_pattern": {
+       "template": "http://127.0.0.1:8101/sale?page={v}",
+       "first": 1,
+       "step": 1
+      },
+      "next_selector": "nav.flex.items-center a[rel~=\"next\"]"
+     }
+    ],
+    "sets": [
+     {
+      "set_id": "set_1",
+      "key": "4eae895c2dab.set_1",
+      "record_selector": "li.flex.gap-4.py-4",
+      "required_kinds": [
+       "title",
+       "link",
+       "image"
+      ],
+      "fields": [
+       {
+        "key": "image",
+        "selector": "img.aspect-square.w-full",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "number",
+        "selector": "div:nth-child(1):nth-last-child(3) > span",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 10,
+         "n": 10
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1
+       },
+       {
+        "key": "title",
+        "selector": "a.font-semibold",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": {
+         "for": 10,
+         "n": 10
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 2
+       },
+       {
+        "key": "price",
+        "selector": "span.font-semibold:nth-child(1)",
+        "type": "MONETARY",
+        "attr": "text",
+        "pair_selector": "span.text-xs.text-gray-500",
+        "is_hidden": false,
+        "subtype": "price",
+        "role": "value",
+        "votes": {
+         "for": 10,
+         "n": 10
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 3
+       },
+       {
+        "key": "price_2",
+        "selector": "span.font-semibold:nth-child(2)",
+        "type": "MONETARY",
+        "attr": "text",
+        "pair_selector": "span.text-xs.text-gray-500",
+        "is_hidden": false,
+        "subtype": "price",
+        "role": "value",
+        "votes": {
+         "for": 10,
+         "n": 10
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 4
+       },
+       {
+        "key": "date",
+        "selector": "div.flex > span:nth-child(3)",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "date",
+        "role": "value",
+        "votes": {
+         "for": 10,
+         "n": 10
+        },
+        "margin": 0.9999,
+        "inferred": true,
+        "order": 5
+       },
+       {
+        "key": "rating",
+        "selector": "span.sr-only",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": true,
+        "subtype": "rating",
+        "role": "value",
+        "votes": {
+         "for": 10,
+         "n": 10
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 6
+       },
+       {
+        "key": "link",
+        "selector": "a.font-semibold",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 2
+       }
+      ],
+      "headings": [],
+      "actions": [
+       {
+        "key": "action",
+        "selector": "button.inline-flex.items-center",
+        "href_selector": null,
+        "off": false
+       }
+      ],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   }
+  ],
+  "records": []
+ }
+}

@@ -1,0 +1,54 @@
+# Settings for the Site Change Sandbox. Every port, interval and seed lives here.
+# One step is one minute of experiment time.
+
+[server]
+host = "127.0.0.1"
+console_port = 8100
+
+# One port per site, so each site has its own origin.
+[sites]
+shop = 8101
+news = 8102
+board = 8103
+jobs = 8104
+forum = 8105
+stay = 8106
+events = 8107
+control = 8108
+market = 8109
+estate = 8110
+gazette = 8111
+
+[schedule]
+seed = "A"
+# Minutes between two changes on the same page (the gradual change is the only exception).
+change_every_minutes = 1
+# No change happens before this minute.
+first_change_minute = 2
+# Changes happen inside the run; the tail is quiet time at the end.
+run_minutes = 60
+tail_minutes = 5
+# How long a temporary change lasts before the page returns to normal.
+temporary_minutes = 3
+# How many steps the gradual change takes (one class renamed per step).
+gradual_steps = 4
+# How often new posts appear on the control pages.
+control_every_minutes = 6
+# Each kind of change is placed on this many different pages (at least two).
+pages_per_kind = 3
+
+[data]
+# The date the generated data treats as today (UTC).
+today = "2026-12-21"
+
+[pages]
+# A late page fills its list after this many seconds (a range, picked per page).
+late_render_seconds = [1.0, 3.0]
+# The very large page is built around this many elements.
+large_page_elements = 90000
+# Records shown before "Load more" or infinite scroll fetches the rest.
+first_batch = 6
+
+[console]
+# How often the status screen asks for fresh state.
+refresh_seconds = 2

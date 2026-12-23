@@ -1,0 +1,1105 @@
+{
+ "meta": {
+  "format": "olssigo-map",
+  "version": 4,
+  "id": "map_15c2dfb6fdb05c8e902e5c1c9abfeed6",
+  "parent": "map_0b1c940d0d775c8d8d30f51f8bc5e667",
+  "saved_at": "2026-12-22T08:26:01.859Z",
+  "cause": {
+   "kind": "sdk_rescan"
+  },
+  "issued_at": "2026-12-22T08:26:01.680Z",
+  "made_by": {
+   "model": "hana",
+   "version": "1.2"
+  },
+  "sampling": {
+   "total": 40,
+   "inferred": 40,
+   "transferred": 0,
+   "skipped": 0,
+   "truncated": false
+  },
+  "options": {
+   "page_checks": true,
+   "cookie_recheck": false,
+   "save_query": true
+  },
+  "rules": {
+   "small_images": "none",
+   "constant_fields": false,
+   "action_fields": false,
+   "hidden_fields": false
+  },
+  "measured": "full",
+  "made": null,
+  "baseline": {
+   "units": {
+    "set_0": {
+     "record_count": 24,
+     "structure_hash": "a60cb5a751e6",
+     "place": {
+      "x": 20,
+      "y": 1595,
+      "w": 682,
+      "h": 2468,
+      "page_w": 1054,
+      "page_h": 4621
+     },
+     "fields": {
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "image": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "size": "larger",
+       "same_in_all": false
+      },
+      "date": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "date_2": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "mid"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     },
+     "unrepaired_at": "2026-12-22T08:26:01.859Z"
+    },
+    "set_1": {
+     "record_count": 5,
+     "structure_hash": "3c16ec02e519",
+     "place": {
+      "x": 735,
+      "y": 254,
+      "w": 299,
+      "h": 150,
+      "page_w": 1054,
+      "page_h": 4621
+     },
+     "fields": {
+      "number": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_4": {
+       "match_rate": 1.0,
+       "value_rate": 0.8,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_12": {
+       "match_rate": 0.2,
+       "value_rate": 0.2,
+       "same_in_all": null,
+       "shape": null
+      },
+      "number_6": {
+       "match_rate": 1.0,
+       "value_rate": 0.8,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_7": {
+       "match_rate": 1.0,
+       "value_rate": 0.8,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_5": {
+       "match_rate": 1.0,
+       "value_rate": 0.8,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_13": {
+       "match_rate": 0.2,
+       "value_rate": 0.2,
+       "same_in_all": null,
+       "shape": null
+      },
+      "number_8": {
+       "match_rate": 0.4,
+       "value_rate": 0.4,
+       "same_in_all": null,
+       "shape": null
+      },
+      "number_9": {
+       "match_rate": 0.2,
+       "value_rate": 0.2,
+       "same_in_all": null,
+       "shape": null
+      },
+      "number_2": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_3": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_11": {
+       "match_rate": 0.2,
+       "value_rate": 0.2,
+       "same_in_all": null,
+       "shape": null
+      },
+      "number_10": {
+       "match_rate": 0.2,
+       "value_rate": 0.2,
+       "same_in_all": null,
+       "shape": null
+      }
+     },
+     "actions": {
+      "action": {
+       "match_rate": 0.5,
+       "label_hash": "4e07408562be"
+      }
+     }
+    },
+    "set_2": {
+     "record_count": 12,
+     "structure_hash": "c23e89dc478b",
+     "place": {
+      "x": 20,
+      "y": 289,
+      "w": 682,
+      "h": 1231,
+      "page_w": 1054,
+      "page_h": 4621
+     },
+     "fields": {
+      "status": {
+       "match_rate": 1.0,
+       "value_rate": 0.4167,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "location": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     },
+     "actions": {
+      "action": {
+       "match_rate": 1.0,
+       "label_hash": "45a5c62241ee"
+      }
+     },
+     "unrepaired_at": "2026-12-22T08:26:01.859Z"
+    },
+    "set_15": {
+     "record_count": 24,
+     "structure_hash": "426299de5580",
+     "place": {
+      "x": 20,
+      "y": 1595,
+      "w": 682,
+      "h": 2468,
+      "page_w": 1054,
+      "page_h": 4621
+     },
+     "fields": {
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "image": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "size": "larger",
+       "same_in_all": false
+      },
+      "date": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "date_2": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "mid"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     },
+     "replaces": "785eacf2f6b7.list_0"
+    },
+    "set_16": {
+     "record_count": 12,
+     "structure_hash": "d179102cf54f",
+     "place": {
+      "x": 20,
+      "y": 289,
+      "w": 682,
+      "h": 1231,
+      "page_w": 1054,
+      "page_h": 4621
+     },
+     "fields": {
+      "status": {
+       "match_rate": 1.0,
+       "value_rate": 0.4167,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "location": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     },
+     "actions": {
+      "action": {
+       "match_rate": 1.0,
+       "label_hash": "45a5c62241ee"
+      }
+     },
+     "replaces": "785eacf2f6b7.list_2"
+    }
+   }
+  }
+ },
+ "page": {
+  "key": "127.0.0.1:8107/schedule#h32tmctytbnf",
+  "url": "http://127.0.0.1:8107/schedule",
+  "domain": "127.0.0.1:8107",
+  "checked_at": "2026-12-22T07:17:21.323Z",
+  "permission": {
+   "robots": {
+    "state": "allowed",
+    "disallowed": false,
+    "rule": "Allow: /",
+    "crawl_delay": null,
+    "checked_at": "2026-12-22T07:17:21.323Z"
+   },
+   "meta_robots": {
+    "noindex": false,
+    "nofollow": false
+   },
+   "x_robots_tag": {
+    "noindex": false,
+    "nofollow": false
+   }
+  },
+  "fetch": {
+   "status": 200,
+   "js_rendered": false,
+   "method": "raw_html_compare",
+   "raw_elements": 1839,
+   "rendered_elements": 1838,
+   "final_url": "http://127.0.0.1:8107/schedule",
+   "redirected": false,
+   "charset": "UTF-8"
+  },
+  "identity": {
+   "session": {
+    "required": false,
+    "method": "cookie_check_off"
+   },
+   "viewport": {
+    "width": 1054,
+    "height": 849
+   }
+  },
+  "network": {
+   "antibot": {
+    "detected": false,
+    "vendors": []
+   },
+   "proxy": {
+    "required": null,
+    "country": null,
+    "source": null
+   },
+   "rate": {
+    "delay_ms": null,
+    "source": null
+   }
+  },
+  "units": {
+   "set_0": {
+    "js_rendered": null,
+    "session_required": null,
+    "in_raw_html": false,
+    "raw_missing_fields": null
+   },
+   "set_1": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": []
+   },
+   "set_2": {
+    "js_rendered": null,
+    "session_required": null,
+    "in_raw_html": false,
+    "raw_missing_fields": null
+   },
+   "set_15": {
+    "js_rendered": null,
+    "session_required": null,
+    "in_raw_html": false,
+    "raw_missing_fields": null
+   },
+   "set_16": {
+    "js_rendered": null,
+    "session_required": null,
+    "in_raw_html": false,
+    "raw_missing_fields": null
+   }
+  }
+ },
+ "extract": {
+  "lists": [
+   {
+    "list_id": "list_0",
+    "key": "785eacf2f6b7.list_0",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_0",
+      "key": "785eacf2f6b7.set_0",
+      "record_selector": "article.t0244-wp-block-rcard",
+      "required_kinds": [
+       "title",
+       "link",
+       "image"
+      ],
+      "fields": [
+       {
+        "key": "title",
+        "selector": "h3.t0244-wp-block-rcard-title > a",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "text",
+        "role": "title",
+        "votes": {
+         "for": 20,
+         "n": 24
+        },
+        "margin": 0.9994,
+        "inferred": true,
+        "order": 2,
+        "prev_key": null
+       },
+       {
+        "key": "image",
+        "selector": "img",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0,
+        "prev_key": null
+       },
+       {
+        "key": "date",
+        "selector": "time.t0244-wp-block-rail-when",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "date",
+        "role": "value",
+        "votes": {
+         "for": 24,
+         "n": 24
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1,
+        "prev_key": null
+       },
+       {
+        "key": "date_2",
+        "selector": "p.t0244-wp-block-rcard-meta",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "date",
+        "role": "value",
+        "votes": {
+         "for": 23,
+         "n": 24
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 3,
+        "prev_key": null
+       },
+       {
+        "key": "link",
+        "selector": "h3.t0244-wp-block-rcard-title > a",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 2,
+        "prev_key": null
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false,
+      "prev_key": "9d813a0eb848.set_0",
+      "prev_list_key": "9d813a0eb848.list_0"
+     }
+    ]
+   },
+   {
+    "list_id": "list_1",
+    "key": "785eacf2f6b7.list_1",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_1",
+      "key": "785eacf2f6b7.set_1",
+      "record_selector": "div > table > tbody > tr",
+      "fields": [
+       {
+        "key": "number",
+        "selector": "td:nth-child(2)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "rank",
+        "role": "value",
+        "votes": {
+         "for": 2,
+         "n": 3
+        },
+        "margin": 0.4809,
+        "inferred": true,
+        "order": 2,
+        "prev_key": null
+       },
+       {
+        "key": "number_4",
+        "selector": "td:nth-child(5)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 3,
+         "n": 3
+        },
+        "margin": 0.9996,
+        "inferred": true,
+        "order": 7,
+        "prev_key": null
+       },
+       {
+        "key": "number_12",
+        "selector": "td:nth-child(6) > a",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "rank",
+        "role": "value",
+        "votes": null,
+        "margin": 0.5232,
+        "inferred": true,
+        "order": 9,
+        "prev_key": null
+       },
+       {
+        "key": "number_6",
+        "selector": "td:nth-child(7)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 3,
+         "n": 3
+        },
+        "margin": 0.9999,
+        "inferred": true,
+        "order": 12,
+        "prev_key": null
+       },
+       {
+        "key": "number_7",
+        "selector": "td:nth-child(1)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "rank",
+        "role": "value",
+        "votes": null,
+        "margin": 0.8926,
+        "inferred": true,
+        "order": 0,
+        "prev_key": null
+       },
+       {
+        "key": "number_5",
+        "selector": "td:nth-child(6)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 3,
+         "n": 3
+        },
+        "margin": 0.9999,
+        "inferred": true,
+        "order": 10,
+        "prev_key": null
+       },
+       {
+        "key": "number_13",
+        "selector": "td:nth-child(7) > a",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "rank",
+        "role": "value",
+        "votes": null,
+        "margin": 0.4967,
+        "inferred": true,
+        "order": 11,
+        "prev_key": null
+       },
+       {
+        "key": "number_8",
+        "selector": "td:nth-child(1) > a",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "rank",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9232,
+        "inferred": true,
+        "order": 1,
+        "prev_key": null
+       },
+       {
+        "key": "number_9",
+        "selector": "td:nth-child(2) > a",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "rank",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9971,
+        "inferred": true,
+        "order": 4,
+        "prev_key": null
+       },
+       {
+        "key": "number_2",
+        "selector": "td:nth-child(3)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": null,
+        "margin": 0.8933,
+        "inferred": true,
+        "order": 3,
+        "prev_key": null
+       },
+       {
+        "key": "number_3",
+        "selector": "td:nth-child(4)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9961,
+        "inferred": true,
+        "order": 5,
+        "prev_key": null
+       },
+       {
+        "key": "number_11",
+        "selector": "td:nth-child(5) > a",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": null,
+        "margin": 0.5259,
+        "inferred": true,
+        "order": 8,
+        "prev_key": null
+       },
+       {
+        "key": "number_10",
+        "selector": "td:nth-child(3) > a",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "rank",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9968,
+        "inferred": true,
+        "order": 6,
+        "prev_key": null
+       }
+      ],
+      "headings": [],
+      "actions": [
+       {
+        "key": "action",
+        "selector": "td:nth-child(4) > a",
+        "href_selector": null,
+        "off": false
+       }
+      ],
+      "name": null,
+      "renamed": false,
+      "off": false,
+      "prev_key": "9d813a0eb848.set_1",
+      "prev_list_key": "9d813a0eb848.list_1"
+     }
+    ]
+   },
+   {
+    "list_id": "list_2",
+    "key": "785eacf2f6b7.list_2",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_2",
+      "key": "785eacf2f6b7.set_2",
+      "record_selector": "article.t0244-hentry",
+      "required_kinds": [
+       "title",
+       "link"
+      ],
+      "fields": [
+       {
+        "key": "status",
+        "selector": "span.t0244-wp-block-ribbon",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "status",
+        "role": "value",
+        "votes": {
+         "for": 5,
+         "n": 5
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 0,
+        "prev_key": null
+       },
+       {
+        "key": "title",
+        "selector": "a",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1,
+        "prev_key": null
+       },
+       {
+        "key": "location",
+        "selector": "span.t0244-wp-block-place",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "place",
+        "role": "value",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 2,
+        "prev_key": null
+       },
+       {
+        "key": "link",
+        "selector": "a",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 1,
+        "prev_key": null
+       }
+      ],
+      "headings": [],
+      "actions": [
+       {
+        "key": "action",
+        "selector": "button.t0244-wp-element-button.t0244-wp-block-btn-cart",
+        "href_selector": null,
+        "off": false
+       }
+      ],
+      "name": null,
+      "renamed": false,
+      "off": false,
+      "prev_key": "9d813a0eb848.set_2",
+      "prev_list_key": "9d813a0eb848.list_2"
+     }
+    ]
+   },
+   {
+    "list_id": "list_15",
+    "key": "fa2e5443903b.list_15",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_15",
+      "key": "fa2e5443903b.set_15",
+      "record_selector": "article.t9482-wp-block-rcard",
+      "required_kinds": [
+       "title",
+       "link",
+       "image"
+      ],
+      "fields": [
+       {
+        "key": "title",
+        "selector": "h3.t9482-wp-block-rcard-title > a",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "text",
+        "role": "title",
+        "votes": {
+         "for": 20,
+         "n": 24
+        },
+        "margin": 0.9994,
+        "inferred": true,
+        "order": 2,
+        "prev_key": null
+       },
+       {
+        "key": "image",
+        "selector": "img",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0,
+        "prev_key": null
+       },
+       {
+        "key": "date",
+        "selector": "time.t9482-wp-block-rail-when",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "date",
+        "role": "value",
+        "votes": {
+         "for": 24,
+         "n": 24
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1,
+        "prev_key": null
+       },
+       {
+        "key": "date_2",
+        "selector": "p.t9482-wp-block-rcard-meta",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "date",
+        "role": "value",
+        "votes": {
+         "for": 23,
+         "n": 24
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 3,
+        "prev_key": null
+       },
+       {
+        "key": "link",
+        "selector": "h3.t9482-wp-block-rcard-title > a",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 2,
+        "prev_key": null
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   },
+   {
+    "list_id": "list_16",
+    "key": "fa2e5443903b.list_16",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_16",
+      "key": "fa2e5443903b.set_16",
+      "record_selector": "article.t9482-hentry",
+      "required_kinds": [
+       "title",
+       "link"
+      ],
+      "fields": [
+       {
+        "key": "status",
+        "selector": "span.t9482-wp-block-ribbon",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "status",
+        "role": "value",
+        "votes": {
+         "for": 5,
+         "n": 5
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 0,
+        "prev_key": null
+       },
+       {
+        "key": "title",
+        "selector": "a",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1,
+        "prev_key": null
+       },
+       {
+        "key": "location",
+        "selector": "span.t9482-wp-block-place",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "place",
+        "role": "value",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 2,
+        "prev_key": null
+       },
+       {
+        "key": "link",
+        "selector": "a",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 1,
+        "prev_key": null
+       }
+      ],
+      "headings": [],
+      "actions": [
+       {
+        "key": "action",
+        "selector": "button.t9482-wp-element-button.t9482-wp-block-btn-cart",
+        "href_selector": null,
+        "off": false
+       }
+      ],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   }
+  ],
+  "records": []
+ }
+}

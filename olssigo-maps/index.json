@@ -1,0 +1,1526 @@
+{
+ "maps": [
+  {
+   "file": "scenario-A/board/answers/09-A2.json",
+   "scenario": "A",
+   "page": "board/answers",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e025",
+    "kind": "A2",
+    "minute": 9
+   },
+   "step": 9,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/board/answers/scan.json",
+   "scenario": "A",
+   "page": "board/answers",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/board/notices/03-B4.json",
+   "scenario": "A",
+   "page": "board/notices",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e009",
+    "kind": "B4",
+    "minute": 3
+   },
+   "step": 5,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/board/notices/scan.json",
+   "scenario": "A",
+   "page": "board/notices",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/board/press/44-R4.json",
+   "scenario": "A",
+   "page": "board/press",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e118",
+    "kind": "R4",
+    "minute": 44
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/board/press/scan.json",
+   "scenario": "A",
+   "page": "board/press",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/board/tenders/50-A6.json",
+   "scenario": "A",
+   "page": "board/tenders",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e133",
+    "kind": "A6",
+    "minute": 50
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/board/tenders/scan.json",
+   "scenario": "A",
+   "page": "board/tenders",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/control/books/scan.json",
+   "scenario": "A",
+   "page": "control/books",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/control/notes/scan.json",
+   "scenario": "A",
+   "page": "control/notes",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/control/recipes/scan.json",
+   "scenario": "A",
+   "page": "control/recipes",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/estate/listing/scan.json",
+   "scenario": "A",
+   "page": "estate/listing",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/estate/listings/scan.json",
+   "scenario": "A",
+   "page": "estate/listings",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/estate/map/scan.json",
+   "scenario": "A",
+   "page": "estate/map",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/events/by-date/46-A2.json",
+   "scenario": "A",
+   "page": "events/by-date",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e124",
+    "kind": "A2",
+    "minute": 46
+   },
+   "step": 46,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/events/by-date/57-A5.json",
+   "scenario": "A",
+   "page": "events/by-date",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e152",
+    "kind": "A5",
+    "minute": 57
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/events/by-date/scan.json",
+   "scenario": "A",
+   "page": "events/by-date",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/events/calendar/37-R4.json",
+   "scenario": "A",
+   "page": "events/calendar",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e104",
+    "kind": "R4",
+    "minute": 37
+   },
+   "step": 47,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/events/calendar/scan.json",
+   "scenario": "A",
+   "page": "events/calendar",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/events/tickets/36-B4.json",
+   "scenario": "A",
+   "page": "events/tickets",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e098",
+    "kind": "B4",
+    "minute": 36
+   },
+   "step": 38,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/events/tickets/scan.json",
+   "scenario": "A",
+   "page": "events/tickets",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/events/upcoming/49-A9.json",
+   "scenario": "A",
+   "page": "events/upcoming",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e132",
+    "kind": "A9",
+    "minute": 49
+   },
+   "step": 57,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/events/upcoming/58-D4.json",
+   "scenario": "A",
+   "page": "events/upcoming",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e157",
+    "kind": "D4",
+    "minute": 58
+   },
+   "step": 58,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/events/upcoming/scan.json",
+   "scenario": "A",
+   "page": "events/upcoming",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/forum/popular/scan.json",
+   "scenario": "A",
+   "page": "forum/popular",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/forum/thread/scan.json",
+   "scenario": "A",
+   "page": "forum/thread",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/forum/threads/29-A2.json",
+   "scenario": "A",
+   "page": "forum/threads",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e082",
+    "kind": "A2",
+    "minute": 29
+   },
+   "step": 29,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/forum/threads/scan.json",
+   "scenario": "A",
+   "page": "forum/threads",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/gazette/classifieds/57-A5.json",
+   "scenario": "A",
+   "page": "gazette/classifieds",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e153",
+    "kind": "A5",
+    "minute": 57
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/gazette/classifieds/scan.json",
+   "scenario": "A",
+   "page": "gazette/classifieds",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/gazette/latest/19-O5.json",
+   "scenario": "A",
+   "page": "gazette/latest",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e052",
+    "kind": "O5",
+    "minute": 19
+   },
+   "step": 39,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/gazette/latest/40-D1.json",
+   "scenario": "A",
+   "page": "gazette/latest",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e113",
+    "kind": "D1",
+    "minute": 40
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/gazette/latest/scan.json",
+   "scenario": "A",
+   "page": "gazette/latest",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/gazette/most-read/42-A6.json",
+   "scenario": "A",
+   "page": "gazette/most-read",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e116",
+    "kind": "A6",
+    "minute": 42
+   },
+   "step": 49,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/gazette/most-read/50-D4.json",
+   "scenario": "A",
+   "page": "gazette/most-read",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e137",
+    "kind": "D4",
+    "minute": 50
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/gazette/most-read/scan.json",
+   "scenario": "A",
+   "page": "gazette/most-read",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/jobs/companies/scan.json",
+   "scenario": "A",
+   "page": "jobs/companies",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/jobs/openings/scan.json",
+   "scenario": "A",
+   "page": "jobs/openings",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/jobs/remote/scan.json",
+   "scenario": "A",
+   "page": "jobs/remote",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/market/flash/scan.json",
+   "scenario": "A",
+   "page": "market/flash",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/market/product/scan.json",
+   "scenario": "A",
+   "page": "market/product",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/market/products/52-A9.json",
+   "scenario": "A",
+   "page": "market/products",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e143",
+    "kind": "A9",
+    "minute": 52
+   },
+   "step": 59,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/market/products/scan.json",
+   "scenario": "A",
+   "page": "market/products",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/market/shop/scan.json",
+   "scenario": "A",
+   "page": "market/shop",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/news/article/scan.json",
+   "scenario": "A",
+   "page": "news/article",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/news/latest/scan.json",
+   "scenario": "A",
+   "page": "news/latest",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/news/most-read/39-A6.json",
+   "scenario": "A",
+   "page": "news/most-read",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e110",
+    "kind": "A6",
+    "minute": 39
+   },
+   "step": 39,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/news/most-read/40-D2.json",
+   "scenario": "A",
+   "page": "news/most-read",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e114",
+    "kind": "D2",
+    "minute": 40
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/news/most-read/scan.json",
+   "scenario": "A",
+   "page": "news/most-read",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/news/section/30-C4.json",
+   "scenario": "A",
+   "page": "news/section",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e088",
+    "kind": "C4",
+    "minute": 30
+   },
+   "step": 32,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/news/section/scan.json",
+   "scenario": "A",
+   "page": "news/section",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/shop/compare/scan.json",
+   "scenario": "A",
+   "page": "shop/compare",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/shop/product/scan.json",
+   "scenario": "A",
+   "page": "shop/product",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/shop/products/scan.json",
+   "scenario": "A",
+   "page": "shop/products",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/shop/reviews/scan.json",
+   "scenario": "A",
+   "page": "shop/reviews",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/shop/sale/scan.json",
+   "scenario": "A",
+   "page": "shop/sale",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/stay/hotels/scan.json",
+   "scenario": "A",
+   "page": "stay/hotels",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/stay/listings/36-A10.json",
+   "scenario": "A",
+   "page": "stay/listings",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e101",
+    "kind": "A10",
+    "minute": 36
+   },
+   "step": 56,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/stay/listings/57-D3.json",
+   "scenario": "A",
+   "page": "stay/listings",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e155",
+    "kind": "D3",
+    "minute": 57
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/stay/listings/scan.json",
+   "scenario": "A",
+   "page": "stay/listings",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/stay/map/43-A4.json",
+   "scenario": "A",
+   "page": "stay/map",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e117",
+    "kind": "A4",
+    "minute": 43
+   },
+   "step": 43,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-A/stay/map/scan.json",
+   "scenario": "A",
+   "page": "stay/map",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/board/answers/41-A10.json",
+   "scenario": "B",
+   "page": "board/answers",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e109",
+    "kind": "A10",
+    "minute": 41
+   },
+   "step": 42,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/board/answers/49-A6.json",
+   "scenario": "B",
+   "page": "board/answers",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e129",
+    "kind": "A6",
+    "minute": 49
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/board/answers/scan.json",
+   "scenario": "B",
+   "page": "board/answers",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/board/notices/scan.json",
+   "scenario": "B",
+   "page": "board/notices",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/board/press/34-R4.json",
+   "scenario": "B",
+   "page": "board/press",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e086",
+    "kind": "R4",
+    "minute": 34
+   },
+   "step": 37,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/board/press/scan.json",
+   "scenario": "B",
+   "page": "board/press",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/board/tenders/47-B4.json",
+   "scenario": "B",
+   "page": "board/tenders",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e125",
+    "kind": "B4",
+    "minute": 47
+   },
+   "step": 48,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/board/tenders/scan.json",
+   "scenario": "B",
+   "page": "board/tenders",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/control/books/scan.json",
+   "scenario": "B",
+   "page": "control/books",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/control/notes/scan.json",
+   "scenario": "B",
+   "page": "control/notes",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/control/recipes/scan.json",
+   "scenario": "B",
+   "page": "control/recipes",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/estate/listing/scan.json",
+   "scenario": "B",
+   "page": "estate/listing",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/estate/listings/scan.json",
+   "scenario": "B",
+   "page": "estate/listings",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/estate/map/scan.json",
+   "scenario": "B",
+   "page": "estate/map",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/events/by-date/57-O5.json",
+   "scenario": "B",
+   "page": "events/by-date",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e155",
+    "kind": "O5",
+    "minute": 57
+   },
+   "step": 65,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/events/by-date/scan.json",
+   "scenario": "B",
+   "page": "events/by-date",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/events/calendar/27-A2.json",
+   "scenario": "B",
+   "page": "events/calendar",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e073",
+    "kind": "A2",
+    "minute": 27
+   },
+   "step": 27,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/events/calendar/32-R1.json",
+   "scenario": "B",
+   "page": "events/calendar",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e082",
+    "kind": "R1",
+    "minute": 32
+   },
+   "step": 51,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/events/calendar/scan.json",
+   "scenario": "B",
+   "page": "events/calendar",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/events/tickets/03-A1.json",
+   "scenario": "B",
+   "page": "events/tickets",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e005",
+    "kind": "A1",
+    "minute": 3
+   },
+   "step": 3,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/events/tickets/17-A5.json",
+   "scenario": "B",
+   "page": "events/tickets",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e048",
+    "kind": "A5",
+    "minute": 17
+   },
+   "step": 54,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/events/tickets/56-D4.json",
+   "scenario": "B",
+   "page": "events/tickets",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e152",
+    "kind": "D4",
+    "minute": 56
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/events/tickets/scan.json",
+   "scenario": "B",
+   "page": "events/tickets",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/events/upcoming/33-C4.json",
+   "scenario": "B",
+   "page": "events/upcoming",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e084",
+    "kind": "C4",
+    "minute": 33
+   },
+   "step": 35,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/events/upcoming/51-R1.json",
+   "scenario": "B",
+   "page": "events/upcoming",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e136",
+    "kind": "R1",
+    "minute": 51
+   },
+   "step": 54,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/events/upcoming/scan.json",
+   "scenario": "B",
+   "page": "events/upcoming",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/forum/popular/37-A6.json",
+   "scenario": "B",
+   "page": "forum/popular",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e095",
+    "kind": "A6",
+    "minute": 37
+   },
+   "step": 37,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/forum/popular/scan.json",
+   "scenario": "B",
+   "page": "forum/popular",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/forum/thread/scan.json",
+   "scenario": "B",
+   "page": "forum/thread",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/forum/threads/44-C4.json",
+   "scenario": "B",
+   "page": "forum/threads",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e118",
+    "kind": "C4",
+    "minute": 44
+   },
+   "step": 44,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/forum/threads/scan.json",
+   "scenario": "B",
+   "page": "forum/threads",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/gazette/classifieds/58-O5.json",
+   "scenario": "B",
+   "page": "gazette/classifieds",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e159",
+    "kind": "O5",
+    "minute": 58
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/gazette/classifieds/scan.json",
+   "scenario": "B",
+   "page": "gazette/classifieds",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/gazette/latest/08-A10.json",
+   "scenario": "B",
+   "page": "gazette/latest",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e021",
+    "kind": "A10",
+    "minute": 8
+   },
+   "step": 12,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/gazette/latest/13-A4.json",
+   "scenario": "B",
+   "page": "gazette/latest",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e036",
+    "kind": "A4",
+    "minute": 13
+   },
+   "step": 39,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/gazette/latest/40-R7.json",
+   "scenario": "B",
+   "page": "gazette/latest",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e107",
+    "kind": "R7",
+    "minute": 40
+   },
+   "step": 51,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/gazette/latest/53-D2.json",
+   "scenario": "B",
+   "page": "gazette/latest",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e145",
+    "kind": "D2",
+    "minute": 53
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/gazette/latest/scan.json",
+   "scenario": "B",
+   "page": "gazette/latest",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/gazette/most-read/scan.json",
+   "scenario": "B",
+   "page": "gazette/most-read",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/jobs/companies/scan.json",
+   "scenario": "B",
+   "page": "jobs/companies",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/jobs/openings/scan.json",
+   "scenario": "B",
+   "page": "jobs/openings",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/jobs/remote/scan.json",
+   "scenario": "B",
+   "page": "jobs/remote",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/market/flash/scan.json",
+   "scenario": "B",
+   "page": "market/flash",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/market/product/scan.json",
+   "scenario": "B",
+   "page": "market/product",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/market/products/scan.json",
+   "scenario": "B",
+   "page": "market/products",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/market/shop/scan.json",
+   "scenario": "B",
+   "page": "market/shop",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/news/article/scan.json",
+   "scenario": "B",
+   "page": "news/article",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/news/latest/17-C4.json",
+   "scenario": "B",
+   "page": "news/latest",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e051",
+    "kind": "C4",
+    "minute": 17
+   },
+   "step": 19,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/news/latest/scan.json",
+   "scenario": "B",
+   "page": "news/latest",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/news/most-read/39-R4.json",
+   "scenario": "B",
+   "page": "news/most-read",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e105",
+    "kind": "R4",
+    "minute": 39
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/news/most-read/scan.json",
+   "scenario": "B",
+   "page": "news/most-read",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/news/section/49-A5.json",
+   "scenario": "B",
+   "page": "news/section",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e130",
+    "kind": "A5",
+    "minute": 49
+   },
+   "step": 51,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/news/section/scan.json",
+   "scenario": "B",
+   "page": "news/section",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/shop/compare/scan.json",
+   "scenario": "B",
+   "page": "shop/compare",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/shop/product/scan.json",
+   "scenario": "B",
+   "page": "shop/product",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/shop/products/20-R6.json",
+   "scenario": "B",
+   "page": "shop/products",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e057",
+    "kind": "R6",
+    "minute": 20
+   },
+   "step": 22,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/shop/products/23-O4.json",
+   "scenario": "B",
+   "page": "shop/products",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e064",
+    "kind": "O4",
+    "minute": 23
+   },
+   "step": 43,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/shop/products/44-R2.json",
+   "scenario": "B",
+   "page": "shop/products",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e119",
+    "kind": "R2",
+    "minute": 44
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/shop/products/scan.json",
+   "scenario": "B",
+   "page": "shop/products",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/shop/reviews/31-A9.json",
+   "scenario": "B",
+   "page": "shop/reviews",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e079",
+    "kind": "A9",
+    "minute": 31
+   },
+   "step": 52,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/shop/reviews/54-D1.json",
+   "scenario": "B",
+   "page": "shop/reviews",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e148",
+    "kind": "D1",
+    "minute": 54
+   },
+   "step": 64,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/shop/reviews/scan.json",
+   "scenario": "B",
+   "page": "shop/reviews",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/shop/sale/scan.json",
+   "scenario": "B",
+   "page": "shop/sale",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/stay/hotels/scan.json",
+   "scenario": "B",
+   "page": "stay/hotels",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/stay/listings/30-O5.json",
+   "scenario": "B",
+   "page": "stay/listings",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e078",
+    "kind": "O5",
+    "minute": 30
+   },
+   "step": 42,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/stay/listings/43-D1.json",
+   "scenario": "B",
+   "page": "stay/listings",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e114",
+    "kind": "D1",
+    "minute": 43
+   },
+   "step": 65,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/stay/listings/scan.json",
+   "scenario": "B",
+   "page": "stay/listings",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/stay/map/37-A4.json",
+   "scenario": "B",
+   "page": "stay/map",
+   "made_by": "rebuild",
+   "after": {
+    "change": "e097",
+    "kind": "A4",
+    "minute": 37
+   },
+   "step": 37,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  },
+  {
+   "file": "scenario-B/stay/map/scan.json",
+   "scenario": "B",
+   "page": "stay/map",
+   "made_by": "scan",
+   "after": null,
+   "step": 0,
+   "model": "Olssigo Hana",
+   "model_version": "1.2"
+  }
+ ]
+}

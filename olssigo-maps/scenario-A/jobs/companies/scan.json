@@ -1,0 +1,308 @@
+{
+ "meta": {
+  "format": "olssigo-map",
+  "version": 4,
+  "id": "map_e1afc48da1a157a6983884fa56b2c114",
+  "parent": null,
+  "saved_at": "2026-12-22T05:35:40.587Z",
+  "cause": {
+   "kind": "extract"
+  },
+  "issued_at": "2026-12-22T05:35:40.468Z",
+  "made_by": {
+   "model": "hana",
+   "version": "1.2"
+  },
+  "sampling": {
+   "total": 36,
+   "inferred": 36,
+   "transferred": 0,
+   "skipped": 0,
+   "truncated": false
+  },
+  "options": {
+   "page_checks": true,
+   "cookie_recheck": false,
+   "save_query": true
+  },
+  "rules": {
+   "small_images": "none",
+   "constant_fields": false,
+   "action_fields": false,
+   "hidden_fields": false
+  },
+  "measured": "full",
+  "made": {
+   "collected_at": "2026-12-22T05:35:36.156Z",
+   "settled": true,
+   "truncated": false,
+   "node_count": 719
+  },
+  "baseline": {
+   "units": {
+    "set_0": {
+     "record_count": 36,
+     "structure_hash": "97e34ed1a3f0",
+     "place": {
+      "x": 20,
+      "y": 413,
+      "w": 1515,
+      "h": 2870,
+      "page_w": 1535,
+      "page_h": 4853
+     },
+     "fields": {
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "mid"
+       }
+      },
+      "status": {
+       "match_rate": 0.3333,
+       "value_rate": 0.0833,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "image": {
+       "match_rate": 0.6667,
+       "value_rate": 0.6667,
+       "size": "larger",
+       "same_in_all": false
+      },
+      "title_2": {
+       "match_rate": 0.6667,
+       "value_rate": 0.6667,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "mid"
+       }
+      },
+      "price": {
+       "match_rate": 0.6667,
+       "value_rate": 0.6667,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "mid"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     },
+     "actions": {
+      "action": {
+       "match_rate": 0.3333,
+       "label_hash": "97a5e41b45dd"
+      }
+     }
+    }
+   }
+  }
+ },
+ "page": {
+  "key": "127.0.0.1:8104/companies#a54chhvegp34",
+  "url": "http://127.0.0.1:8104/companies",
+  "domain": "127.0.0.1:8104",
+  "checked_at": "2026-12-22T05:35:36.143Z",
+  "permission": {
+   "robots": {
+    "state": "allowed",
+    "disallowed": false,
+    "rule": "Allow: /",
+    "crawl_delay": null,
+    "checked_at": "2026-12-22T05:35:17.653Z"
+   },
+   "meta_robots": {
+    "noindex": false,
+    "nofollow": false
+   },
+   "x_robots_tag": {
+    "noindex": false,
+    "nofollow": false
+   }
+  },
+  "fetch": {
+   "status": 200,
+   "final_url": "http://127.0.0.1:8104/companies",
+   "redirected": false,
+   "charset": "UTF-8",
+   "js_rendered": false,
+   "method": "raw_html_compare",
+   "raw_elements": 1095,
+   "rendered_elements": 1094
+  },
+  "identity": {
+   "viewport": {
+    "width": 1054,
+    "height": 849
+   },
+   "session": {
+    "required": false,
+    "method": "cookie_check_off"
+   }
+  },
+  "network": {
+   "antibot": {
+    "detected": false,
+    "vendors": []
+   },
+   "proxy": {
+    "required": null,
+    "country": null,
+    "source": null
+   },
+   "rate": {
+    "delay_ms": null,
+    "source": null
+   }
+  },
+  "units": {
+   "set_0": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [],
+    "grew_on_scroll": false
+   }
+  }
+ },
+ "extract": {
+  "lists": [
+   {
+    "list_id": "list_0",
+    "key": "9067f9b0136c.list_0",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_0",
+      "key": "9067f9b0136c.set_0",
+      "record_selector": "section > ul > li",
+      "required_kinds": [
+       "title",
+       "link"
+      ],
+      "fields": [
+       {
+        "key": "title",
+        "selector": "a",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "status",
+        "selector": "span.Ribbon_root__UV7-5",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "status",
+        "role": "value",
+        "votes": {
+         "for": 2,
+         "n": 3
+        },
+        "margin": 0.9746,
+        "inferred": true,
+        "order": 2
+       },
+       {
+        "key": "image",
+        "selector": "img",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 1
+       },
+       {
+        "key": "title_2",
+        "selector": "span:nth-child(2)",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": {
+         "for": 24,
+         "n": 24
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 3
+       },
+       {
+        "key": "price",
+        "selector": "span:nth-child(3)",
+        "type": "MONETARY",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "price",
+        "role": "value",
+        "votes": {
+         "for": 24,
+         "n": 24
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 4
+       },
+       {
+        "key": "link",
+        "selector": "a",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0
+       }
+      ],
+      "headings": [],
+      "actions": [
+       {
+        "key": "action",
+        "selector": "button",
+        "href_selector": null,
+        "off": false
+       }
+      ],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   }
+  ],
+  "records": []
+ }
+}

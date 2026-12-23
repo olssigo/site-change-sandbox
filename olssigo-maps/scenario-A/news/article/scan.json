@@ -1,0 +1,316 @@
+{
+ "meta": {
+  "format": "olssigo-map",
+  "version": 4,
+  "id": "map_077200ad2acb56f5bfc74cf3bbf16009",
+  "parent": null,
+  "saved_at": "2026-12-22T05:34:28.277Z",
+  "cause": {
+   "kind": "extract"
+  },
+  "issued_at": "2026-12-22T05:34:28.171Z",
+  "made_by": {
+   "model": "hana",
+   "version": "1.2"
+  },
+  "sampling": {
+   "total": 36,
+   "inferred": 36,
+   "transferred": 0,
+   "skipped": 0,
+   "truncated": false
+  },
+  "options": {
+   "page_checks": true,
+   "cookie_recheck": false,
+   "save_query": true
+  },
+  "rules": {
+   "small_images": "none",
+   "constant_fields": false,
+   "action_fields": false,
+   "hidden_fields": false
+  },
+  "measured": "full",
+  "made": {
+   "collected_at": "2026-12-22T05:34:24.270Z",
+   "settled": true,
+   "truncated": false,
+   "node_count": 495
+  },
+  "baseline": {
+   "units": {
+    "set_0": {
+     "record_count": 28,
+     "structure_hash": "0b5168887327",
+     "place": {
+      "x": 20,
+      "y": 1840,
+      "w": 999,
+      "h": 919,
+      "page_w": 1039,
+      "page_h": 4830
+     },
+     "fields": {
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "mid"
+       }
+      },
+      "category": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     }
+    },
+    "set_1": {
+     "record_count": 8,
+     "structure_hash": "79a21654cfb1",
+     "place": {
+      "x": 42,
+      "y": 198,
+      "w": 977,
+      "h": 271,
+      "page_w": 1039,
+      "page_h": 4830
+     },
+     "fields": {
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "mid"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     }
+    }
+   }
+  }
+ },
+ "page": {
+  "key": "127.0.0.1:8102/news/2026/12/harbor-vote#fi34fq6mszxb",
+  "url": "http://127.0.0.1:8102/news/2026/12/harbor-vote",
+  "domain": "127.0.0.1:8102",
+  "checked_at": "2026-12-22T05:34:24.259Z",
+  "permission": {
+   "robots": {
+    "state": "allowed",
+    "disallowed": false,
+    "rule": "Allow: /",
+    "crawl_delay": null,
+    "checked_at": "2026-12-22T05:34:05.817Z"
+   },
+   "meta_robots": {
+    "noindex": false,
+    "nofollow": false
+   },
+   "x_robots_tag": {
+    "noindex": false,
+    "nofollow": false
+   }
+  },
+  "fetch": {
+   "status": 200,
+   "final_url": "http://127.0.0.1:8102/news/2026/12/harbor-vote",
+   "redirected": false,
+   "charset": "UTF-8",
+   "js_rendered": false,
+   "method": "raw_html_compare",
+   "raw_elements": 1886,
+   "rendered_elements": 1885
+  },
+  "identity": {
+   "viewport": {
+    "width": 1054,
+    "height": 849
+   },
+   "session": {
+    "required": false,
+    "method": "cookie_check_off"
+   }
+  },
+  "network": {
+   "antibot": {
+    "detected": false,
+    "vendors": []
+   },
+   "proxy": {
+    "required": null,
+    "country": null,
+    "source": null
+   },
+   "rate": {
+    "delay_ms": null,
+    "source": null
+   }
+  },
+  "units": {
+   "set_0": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [],
+    "grew_on_scroll": false
+   },
+   "set_1": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [],
+    "grew_on_scroll": false
+   }
+  }
+ },
+ "extract": {
+  "lists": [
+   {
+    "list_id": "list_0",
+    "key": "e20f2171b324.list_0",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_0",
+      "key": "e20f2171b324.set_0",
+      "record_selector": "ul.ne-rlinks > li",
+      "required_kinds": [
+       "title",
+       "link"
+      ],
+      "fields": [
+       {
+        "key": "title",
+        "selector": "a",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "text",
+        "role": "title",
+        "votes": {
+         "for": 28,
+         "n": 28
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "category",
+        "selector": "small",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "category",
+        "role": "value",
+        "votes": {
+         "for": 28,
+         "n": 28
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1
+       },
+       {
+        "key": "link",
+        "selector": "a",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   },
+   {
+    "list_id": "list_1",
+    "key": "e20f2171b324.list_1",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_1",
+      "key": "e20f2171b324.set_1",
+      "record_selector": "li.ne-pop-item",
+      "required_kinds": [
+       "title",
+       "link"
+      ],
+      "fields": [
+       {
+        "key": "title",
+        "selector": "a.ne-pop-link",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "text",
+        "role": "title",
+        "votes": {
+         "for": 8,
+         "n": 8
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "link",
+        "selector": "a.ne-pop-link",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   }
+  ],
+  "records": []
+ }
+}

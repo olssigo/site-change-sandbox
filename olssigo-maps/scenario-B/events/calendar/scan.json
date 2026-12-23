@@ -1,0 +1,787 @@
+{
+ "meta": {
+  "format": "olssigo-map",
+  "version": 4,
+  "id": "map_738c718c248558e59c4d71ed1575ebd4",
+  "parent": null,
+  "saved_at": "2026-12-22T07:17:36.096Z",
+  "cause": {
+   "kind": "extract"
+  },
+  "issued_at": "2026-12-22T07:17:36.006Z",
+  "made_by": {
+   "model": "hana",
+   "version": "1.2"
+  },
+  "sampling": {
+   "total": 33,
+   "inferred": 33,
+   "transferred": 0,
+   "skipped": 0,
+   "truncated": false
+  },
+  "options": {
+   "page_checks": true,
+   "cookie_recheck": false,
+   "save_query": true
+  },
+  "rules": {
+   "small_images": "none",
+   "constant_fields": false,
+   "action_fields": false,
+   "hidden_fields": false
+  },
+  "measured": "full",
+  "made": {
+   "collected_at": "2026-12-22T07:17:31.631Z",
+   "settled": true,
+   "truncated": false,
+   "node_count": 584
+  },
+  "baseline": {
+   "units": {
+    "set_0": {
+     "record_count": 28,
+     "structure_hash": "bf5e30816030",
+     "place": {
+      "x": 20,
+      "y": 1060,
+      "w": 682,
+      "h": 3070,
+      "page_w": 1054,
+      "page_h": 4689
+     },
+     "fields": {
+      "image": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "size": "larger",
+       "same_in_all": false
+      },
+      "date": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "date_2": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "mid"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     }
+    },
+    "set_1": {
+     "record_count": 5,
+     "structure_hash": "e4a31c2fa48f",
+     "place": {
+      "x": 21,
+      "y": 384,
+      "w": 681,
+      "h": 599,
+      "page_w": 1054,
+      "page_h": 4689
+     },
+     "fields": {
+      "number": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "title_4": {
+       "match_rate": 0.2,
+       "value_rate": 0.2,
+       "same_in_all": null,
+       "shape": null
+      },
+      "time_5": {
+       "match_rate": 0.2,
+       "value_rate": 0.2,
+       "same_in_all": null,
+       "shape": null
+      },
+      "number_2": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_3": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_4": {
+       "match_rate": 0.8,
+       "value_rate": 0.8,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "title_3": {
+       "match_rate": 0.4,
+       "value_rate": 0.4,
+       "same_in_all": null,
+       "shape": null
+      },
+      "time_3": {
+       "match_rate": 0.4,
+       "value_rate": 0.4,
+       "same_in_all": null,
+       "shape": null
+      },
+      "number_6": {
+       "match_rate": 0.8,
+       "value_rate": 0.8,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "name": {
+       "match_rate": 0.4,
+       "value_rate": 0.4,
+       "same_in_all": null,
+       "shape": null
+      },
+      "time_4": {
+       "match_rate": 0.4,
+       "value_rate": 0.4,
+       "same_in_all": null,
+       "shape": null
+      },
+      "title_2": {
+       "match_rate": 0.6,
+       "value_rate": 0.6,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "time_2": {
+       "match_rate": 0.6,
+       "value_rate": 0.6,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_5": {
+       "match_rate": 0.8,
+       "value_rate": 0.8,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "name_2": {
+       "match_rate": 0.2,
+       "value_rate": 0.2,
+       "same_in_all": null,
+       "shape": null
+      },
+      "time_6": {
+       "match_rate": 0.2,
+       "value_rate": 0.2,
+       "same_in_all": null,
+       "shape": null
+      },
+      "title": {
+       "match_rate": 0.6,
+       "value_rate": 0.6,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "time": {
+       "match_rate": 0.6,
+       "value_rate": 0.6,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "title_5": {
+       "match_rate": 0.2,
+       "value_rate": 0.2,
+       "same_in_all": null,
+       "shape": null
+      },
+      "name_3": {
+       "match_rate": 0.2,
+       "value_rate": 0.2,
+       "same_in_all": null,
+       "shape": null
+      },
+      "time_7": {
+       "match_rate": 0.2,
+       "value_rate": 0.2,
+       "same_in_all": null,
+       "shape": null
+      },
+      "time_8": {
+       "match_rate": 0.2,
+       "value_rate": 0.2,
+       "same_in_all": null,
+       "shape": null
+      }
+     }
+    }
+   }
+  }
+ },
+ "page": {
+  "key": "127.0.0.1:8107/calendar#2rmengy2t7uc",
+  "url": "http://127.0.0.1:8107/calendar",
+  "domain": "127.0.0.1:8107",
+  "checked_at": "2026-12-22T07:17:31.619Z",
+  "permission": {
+   "robots": {
+    "state": "allowed",
+    "disallowed": false,
+    "rule": "Allow: /",
+    "crawl_delay": null,
+    "checked_at": "2026-12-22T07:17:21.323Z"
+   },
+   "meta_robots": {
+    "noindex": false,
+    "nofollow": false
+   },
+   "x_robots_tag": {
+    "noindex": false,
+    "nofollow": false
+   }
+  },
+  "fetch": {
+   "status": 200,
+   "final_url": "http://127.0.0.1:8107/calendar",
+   "redirected": false,
+   "charset": "UTF-8",
+   "js_rendered": false,
+   "method": "raw_html_compare",
+   "raw_elements": 1657,
+   "rendered_elements": 1656
+  },
+  "identity": {
+   "viewport": {
+    "width": 1054,
+    "height": 849
+   },
+   "session": {
+    "required": false,
+    "method": "cookie_check_off"
+   }
+  },
+  "network": {
+   "antibot": {
+    "detected": false,
+    "vendors": []
+   },
+   "proxy": {
+    "required": null,
+    "country": null,
+    "source": null
+   },
+   "rate": {
+    "delay_ms": null,
+    "source": null
+   }
+  },
+  "units": {
+   "set_0": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [],
+    "grew_on_scroll": false
+   },
+   "set_1": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [],
+    "grew_on_scroll": false
+   }
+  }
+ },
+ "extract": {
+  "lists": [
+   {
+    "list_id": "list_0",
+    "key": "5d43eb27e623.list_0",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_0",
+      "key": "5d43eb27e623.set_0",
+      "record_selector": "article.wp-block-rcard",
+      "required_kinds": [
+       "title",
+       "link",
+       "image"
+      ],
+      "fields": [
+       {
+        "key": "image",
+        "selector": "img",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "date",
+        "selector": "time.wp-block-rail-when",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "date",
+        "role": "value",
+        "votes": {
+         "for": 28,
+         "n": 28
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1
+       },
+       {
+        "key": "title",
+        "selector": "h3.wp-block-rcard-title > a",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": {
+         "for": 12,
+         "n": 28
+        },
+        "margin": 0.9989,
+        "inferred": true,
+        "order": 2
+       },
+       {
+        "key": "date_2",
+        "selector": "p.wp-block-rcard-meta",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "date",
+        "role": "value",
+        "votes": {
+         "for": 25,
+         "n": 28
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 3
+       },
+       {
+        "key": "link",
+        "selector": "h3.wp-block-rcard-title > a",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 2
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   },
+   {
+    "list_id": "list_1",
+    "key": "5d43eb27e623.list_1",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_1",
+      "key": "5d43eb27e623.set_1",
+      "record_selector": "tr.wp-block-week",
+      "required_kinds": [
+       "title"
+      ],
+      "fields": [
+       {
+        "key": "number",
+        "selector": "td.wp-block-day:nth-child(5) > span.wp-block-daynum",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 2,
+         "n": 3
+        },
+        "margin": 0.9998,
+        "inferred": true,
+        "order": 12
+       },
+       {
+        "key": "title_4",
+        "selector": "td.wp-block-day:nth-child(5) > div.wp-block-ev-item > a.wp-block-ev",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": null,
+        "margin": 0.9971,
+        "inferred": true,
+        "order": 9
+       },
+       {
+        "key": "time_5",
+        "selector": "td.wp-block-day:nth-child(5) > div.wp-block-ev-item > span.wp-block-ev-time",
+        "type": "TIME",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "time",
+        "role": "value",
+        "votes": null,
+        "margin": 1.0,
+        "inferred": true,
+        "order": 10
+       },
+       {
+        "key": "number_2",
+        "selector": "td.wp-block-day:nth-child(6) > span.wp-block-daynum",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 4,
+         "n": 4
+        },
+        "margin": 0.9986,
+        "inferred": true,
+        "order": 16
+       },
+       {
+        "key": "number_3",
+        "selector": "td.wp-block-day:nth-child(7) > span.wp-block-daynum",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 5,
+         "n": 5
+        },
+        "margin": 0.9993,
+        "inferred": true,
+        "order": 20
+       },
+       {
+        "key": "number_4",
+        "selector": "td.wp-block-day:nth-child(1) > span.wp-block-daynum",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "rank",
+        "role": "value",
+        "votes": {
+         "for": 2,
+         "n": 4
+        },
+        "margin": 0.8286,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "title_3",
+        "selector": "td.wp-block-day:nth-child(1) > div.wp-block-ev-item > a.wp-block-ev",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": null,
+        "margin": 0.9946,
+        "inferred": true,
+        "order": 1
+       },
+       {
+        "key": "time_3",
+        "selector": "td.wp-block-day:nth-child(1) > div.wp-block-ev-item > span.wp-block-ev-time",
+        "type": "TIME",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "time",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9994,
+        "inferred": true,
+        "order": 3
+       },
+       {
+        "key": "number_6",
+        "selector": "td.wp-block-day:nth-child(4) > span.wp-block-daynum",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 4,
+         "n": 4
+        },
+        "margin": 0.987,
+        "inferred": true,
+        "order": 4
+       },
+       {
+        "key": "name",
+        "selector": "td.wp-block-day:nth-child(7) > div.wp-block-ev-item > a.wp-block-ev",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9667,
+        "inferred": true,
+        "order": 19
+       },
+       {
+        "key": "time_4",
+        "selector": "td.wp-block-day:nth-child(7) > div.wp-block-ev-item > span.wp-block-ev-time",
+        "type": "TIME",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "time",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9982,
+        "inferred": true,
+        "order": 21
+       },
+       {
+        "key": "title_2",
+        "selector": "div.wp-block-ev-item:nth-child(3) > a.wp-block-ev",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": null,
+        "margin": 0.9999,
+        "inferred": true,
+        "order": 6
+       },
+       {
+        "key": "time_2",
+        "selector": "div.wp-block-ev-item:nth-child(3) > span.wp-block-ev-time",
+        "type": "TIME",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "time",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9999,
+        "inferred": true,
+        "order": 8
+       },
+       {
+        "key": "number_5",
+        "selector": "td.wp-block-day:nth-child(2) > span.wp-block-daynum",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9969,
+        "inferred": true,
+        "order": 2
+       },
+       {
+        "key": "name_2",
+        "selector": "td.wp-block-day:nth-child(2) > div.wp-block-ev-item > a.wp-block-ev",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "value",
+        "votes": null,
+        "margin": 0.1633,
+        "inferred": true,
+        "order": 11
+       },
+       {
+        "key": "time_6",
+        "selector": "td.wp-block-day:nth-child(2) > div.wp-block-ev-item > span.wp-block-ev-time",
+        "type": "TIME",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "time",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9999,
+        "inferred": true,
+        "order": 14
+       },
+       {
+        "key": "title",
+        "selector": "td.wp-block-day:nth-child(4) > div.wp-block-ev-item:nth-child(2) > a.wp-block-ev",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": {
+         "for": 3,
+         "n": 3
+        },
+        "margin": 0.988,
+        "inferred": true,
+        "order": 5
+       },
+       {
+        "key": "time",
+        "selector": "td.wp-block-day:nth-child(4) > div.wp-block-ev-item:nth-child(2) > span.wp-block-ev-time",
+        "type": "TIME",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "time",
+        "role": "value",
+        "votes": {
+         "for": 3,
+         "n": 3
+        },
+        "margin": 0.999,
+        "inferred": true,
+        "order": 7
+       },
+       {
+        "key": "title_5",
+        "selector": "td.wp-block-day:nth-child(6) > div.wp-block-ev-item:nth-child(3) > a.wp-block-ev",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": null,
+        "margin": 0.9993,
+        "inferred": true,
+        "order": 17
+       },
+       {
+        "key": "name_3",
+        "selector": "td.wp-block-day:nth-child(6) > div.wp-block-ev-item:nth-child(2) > a.wp-block-ev",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9751,
+        "inferred": true,
+        "order": 13
+       },
+       {
+        "key": "time_7",
+        "selector": "td.wp-block-day:nth-child(6) > div.wp-block-ev-item:nth-child(2) > span.wp-block-ev-time",
+        "type": "TIME",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "time",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9966,
+        "inferred": true,
+        "order": 15
+       },
+       {
+        "key": "time_8",
+        "selector": "td.wp-block-day:nth-child(6) > div.wp-block-ev-item:nth-child(3) > span.wp-block-ev-time",
+        "type": "TIME",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "time",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9996,
+        "inferred": true,
+        "order": 18
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   }
+  ],
+  "records": []
+ }
+}

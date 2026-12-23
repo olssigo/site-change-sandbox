@@ -1,0 +1,950 @@
+{
+ "meta": {
+  "format": "olssigo-map",
+  "version": 4,
+  "id": "map_e4e02e50d6a15833b21ef9cab576ef83",
+  "parent": "map_c636cd9700c85f54803517424fadf71b",
+  "saved_at": "2026-12-22T06:09:21.932Z",
+  "cause": {
+   "kind": "sdk_rescan"
+  },
+  "issued_at": "2026-12-22T06:09:21.675Z",
+  "made_by": {
+   "model": "hana",
+   "version": "1.2"
+  },
+  "sampling": {
+   "total": 74,
+   "inferred": 74,
+   "transferred": 0,
+   "skipped": 0,
+   "truncated": false
+  },
+  "options": {
+   "page_checks": true,
+   "cookie_recheck": false,
+   "save_query": true
+  },
+  "rules": {
+   "small_images": "none",
+   "constant_fields": false,
+   "action_fields": false,
+   "hidden_fields": false
+  },
+  "measured": "full",
+  "made": null,
+  "baseline": {
+   "units": {
+    "set_0": {
+     "list_count": 1,
+     "record_count": 40,
+     "structure_hash": "d7d05b6e2bfd",
+     "place": {
+      "x": 21,
+      "y": 3664,
+      "w": 1012,
+      "h": 2552,
+      "page_w": 1054,
+      "page_h": 6705
+     },
+     "fields": {
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "number": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "number_2": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "name_2": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       },
+       "label_hash": "43ce6022b931"
+      },
+      "date": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "body": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "mid"
+       }
+      },
+      "name_3": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       },
+       "label_hash": "43ce6022b931"
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     },
+     "paginations": {
+      "0": {
+       "last_linked_page": 5
+      }
+     }
+    },
+    "set_1": {
+     "list_count": 1,
+     "record_count": 12,
+     "structure_hash": "8441aeff73a3",
+     "place": {
+      "x": 20,
+      "y": 226,
+      "w": 1014,
+      "h": 1771,
+      "page_w": 1054,
+      "page_h": 6705
+     },
+     "fields": {
+      "image": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "size": "avatar",
+       "same_in_all": false
+      },
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "mid"
+       }
+      },
+      "name": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "number": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_5": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_8": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_4": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "date": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_10": {
+       "match_rate": 0.75,
+       "value_rate": 0.75,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_3": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_9": {
+       "match_rate": 0.8333,
+       "value_rate": 0.8333,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_6": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "status": {
+       "match_rate": 0.3333,
+       "value_rate": 0.3333,
+       "same_in_all": true,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "number_7": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     },
+     "actions": {
+      "action": {
+       "match_rate": 1.0,
+       "label_hash": "b408405a7fc3"
+      },
+      "action_2": {
+       "match_rate": 1.0,
+       "label_hash": "3aa49f16d2a4"
+      },
+      "action_3": {
+       "match_rate": 1.0,
+       "label_hash": "2e177046bb7b"
+      }
+     },
+     "paginations": {
+      "0": {
+       "last_linked_page": 5
+      }
+     }
+    },
+    "set_2": {
+     "record_count": 36,
+     "structure_hash": "0b5168887327",
+     "place": {
+      "x": 20,
+      "y": 2133,
+      "w": 1014,
+      "h": 867,
+      "page_w": 1054,
+      "page_h": 6705
+     },
+     "fields": {
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "mid"
+       }
+      },
+      "number": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     }
+    }
+   }
+  }
+ },
+ "page": {
+  "key": "127.0.0.1:8105/forum/allgemein#jz4gde2qaemr",
+  "url": "http://127.0.0.1:8105/forum/allgemein",
+  "domain": "127.0.0.1:8105",
+  "checked_at": "2026-12-22T05:35:52.657Z",
+  "permission": {
+   "robots": {
+    "state": "allowed",
+    "disallowed": false,
+    "rule": "Allow: /",
+    "crawl_delay": null,
+    "checked_at": "2026-12-22T05:35:52.657Z"
+   },
+   "meta_robots": {
+    "noindex": false,
+    "nofollow": false
+   },
+   "x_robots_tag": {
+    "noindex": false,
+    "nofollow": false
+   }
+  },
+  "fetch": {
+   "status": 200,
+   "js_rendered": false,
+   "method": "raw_html_compare",
+   "raw_elements": 1659,
+   "rendered_elements": 1658,
+   "final_url": "http://127.0.0.1:8105/forum/allgemein",
+   "redirected": false,
+   "charset": "UTF-8"
+  },
+  "identity": {
+   "session": {
+    "required": false,
+    "method": "cookie_check_off"
+   },
+   "viewport": {
+    "width": 1054,
+    "height": 849
+   }
+  },
+  "network": {
+   "antibot": {
+    "detected": false,
+    "vendors": []
+   },
+   "proxy": {
+    "required": null,
+    "country": null,
+    "source": null
+   },
+   "rate": {
+    "delay_ms": null,
+    "source": null
+   }
+  },
+  "units": {
+   "set_0": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": []
+   },
+   "set_1": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": []
+   },
+   "set_2": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": []
+   }
+  }
+ },
+ "extract": {
+  "lists": [
+   {
+    "list_id": "list_0",
+    "key": "607f3664fb22.list_0",
+    "list_selector": "div.wUUeDX",
+    "instance_key": null,
+    "block": true,
+    "headers": [],
+    "paginations": [
+     {
+      "selector": "div.JqlnWL",
+      "relative": true,
+      "soft": false,
+      "kind": "numbered",
+      "links_selector": "div.JqlnWL a[href]",
+      "url_pattern": {
+       "template": "http://127.0.0.1:8105/forum/allgemein?page={v}",
+       "first": 1,
+       "step": 1
+      },
+      "next_selector": "div.JqlnWL a[rel~=\"next\"]"
+     }
+    ],
+    "sets": [
+     {
+      "set_id": "set_0",
+      "key": "607f3664fb22.set_0",
+      "record_selector": "div.zUfbpM",
+      "required_kinds": [
+       "title",
+       "link"
+      ],
+      "fields": [
+       {
+        "key": "title",
+        "selector": "div.QLwXKs > a",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "text",
+        "role": "title",
+        "votes": {
+         "for": 40,
+         "n": 40
+        },
+        "margin": 0.9999,
+        "inferred": true,
+        "order": 0,
+        "prev_key": null
+       },
+       {
+        "key": "number",
+        "selector": "div.WZsOBm > span:nth-child(1)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 40,
+         "n": 40
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 2,
+        "prev_key": null
+       },
+       {
+        "key": "number_2",
+        "selector": "span:nth-child(2)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 40,
+         "n": 40
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 3,
+        "prev_key": null
+       },
+       {
+        "key": "name_2",
+        "selector": "div.jKNTuq > a:nth-child(1)",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "label_selector": "div.jKNTuq",
+        "subtype": "name",
+        "role": "value",
+        "votes": {
+         "for": 27,
+         "n": 27
+        },
+        "margin": 0.9998,
+        "inferred": true,
+        "order": 4,
+        "prev_key": null
+       },
+       {
+        "key": "date",
+        "selector": "time",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "date",
+        "role": "value",
+        "votes": {
+         "for": 40,
+         "n": 40
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 6,
+        "prev_key": null
+       },
+       {
+        "key": "body",
+        "selector": "div.QLwXKs > small",
+        "type": "TEXT",
+        "attr": "md",
+        "is_hidden": false,
+        "subtype": null,
+        "role": "body",
+        "votes": {
+         "for": 37,
+         "n": 40
+        },
+        "margin": 0.6288,
+        "inferred": true,
+        "order": 1,
+        "prev_key": null
+       },
+       {
+        "key": "name_3",
+        "selector": "a.iJirDh",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "label_selector": "div.jKNTuq",
+        "subtype": "name",
+        "role": "value",
+        "votes": {
+         "for": 13,
+         "n": 13
+        },
+        "margin": 0.9999,
+        "inferred": true,
+        "order": 5,
+        "prev_key": null
+       },
+       {
+        "key": "link",
+        "selector": "div.QLwXKs > a",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0,
+        "prev_key": null
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false,
+      "prev_key": "ad2649d24687.set_0",
+      "prev_list_key": "ad2649d24687.list_0"
+     },
+     {
+      "set_id": "set_1",
+      "key": "607f3664fb22.set_1",
+      "record_selector": "div.AkUQlc",
+      "required_kinds": [
+       "title",
+       "link",
+       "image"
+      ],
+      "fields": [
+       {
+        "key": "image",
+        "selector": "img.jGFFos",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0,
+        "prev_key": null
+       },
+       {
+        "key": "title",
+        "selector": "a.NtowiV",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "text",
+        "role": "title",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 2,
+        "prev_key": null
+       },
+       {
+        "key": "name",
+        "selector": "span.WpDSmn",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "value",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 0.9932,
+        "inferred": true,
+        "order": 3,
+        "prev_key": null
+       },
+       {
+        "key": "number",
+        "selector": "span.MXnatn:nth-child(2) > span.ypMaMs > span.qUDGyI > span:nth-child(1)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 7,
+         "n": 7
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 4,
+        "prev_key": null
+       },
+       {
+        "key": "number_5",
+        "selector": "span.MXnatn:nth-child(3) > span.ypMaMs > span.qUDGyI > span:nth-child(2)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 5,
+         "n": 5
+        },
+        "margin": 0.9998,
+        "inferred": true,
+        "order": 8,
+        "prev_key": null
+       },
+       {
+        "key": "number_8",
+        "selector": "span:nth-child(5)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 6,
+         "n": 6
+        },
+        "margin": 0.9998,
+        "inferred": true,
+        "order": 11,
+        "prev_key": null
+       },
+       {
+        "key": "number_4",
+        "selector": "span.MXnatn:nth-child(3) > span.ypMaMs > span.qUDGyI > span:nth-child(1)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 5,
+         "n": 5
+        },
+        "margin": 0.999,
+        "inferred": true,
+        "order": 7,
+        "prev_key": null
+       },
+       {
+        "key": "date",
+        "selector": "span.thooML",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "date",
+        "role": "value",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 0.9998,
+        "inferred": true,
+        "order": 13,
+        "prev_key": null
+       },
+       {
+        "key": "number_10",
+        "selector": "span.MXnatn:nth-child(2) > span.ypMaMs > span.qUDGyI > span:nth-child(3)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 3,
+         "n": 3
+        },
+        "margin": 0.9995,
+        "inferred": true,
+        "order": 6,
+        "prev_key": null
+       },
+       {
+        "key": "number_3",
+        "selector": "span.MXnatn:nth-child(2) > span.ypMaMs > span.qUDGyI > span:nth-child(2)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 6,
+         "n": 6
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 5,
+        "prev_key": null
+       },
+       {
+        "key": "number_9",
+        "selector": "span:nth-child(6)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 4,
+         "n": 4
+        },
+        "margin": 0.9999,
+        "inferred": true,
+        "order": 12,
+        "prev_key": null
+       },
+       {
+        "key": "number_6",
+        "selector": "span.MXnatn:nth-child(3) > span.ypMaMs > span.qUDGyI > span:nth-child(3)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 9,
+         "n": 9
+        },
+        "margin": 0.999,
+        "inferred": true,
+        "order": 9,
+        "prev_key": null
+       },
+       {
+        "key": "status",
+        "selector": "em.sSAWpy",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "status",
+        "role": "value",
+        "votes": {
+         "for": 4,
+         "n": 4
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1,
+        "prev_key": null
+       },
+       {
+        "key": "number_7",
+        "selector": "span.qUDGyI > span:nth-child(4)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 4,
+         "n": 4
+        },
+        "margin": 0.9994,
+        "inferred": true,
+        "order": 10,
+        "prev_key": null
+       },
+       {
+        "key": "link",
+        "selector": "a.NtowiV",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 2,
+        "prev_key": null
+       }
+      ],
+      "headings": [],
+      "actions": [
+       {
+        "key": "action",
+        "selector": "button.GHzlRn:nth-child(1)",
+        "href_selector": null,
+        "off": false
+       },
+       {
+        "key": "action_2",
+        "selector": "button.GHzlRn:nth-child(2)",
+        "href_selector": null,
+        "off": false
+       },
+       {
+        "key": "action_3",
+        "selector": "button.GHzlRn:nth-child(3)",
+        "href_selector": null,
+        "off": false
+       }
+      ],
+      "name": null,
+      "renamed": false,
+      "off": false,
+      "prev_key": "ad2649d24687.set_1",
+      "prev_list_key": "ad2649d24687.list_0"
+     }
+    ]
+   },
+   {
+    "list_id": "list_1",
+    "key": "ad2649d24687.list_1",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_2",
+      "key": "ad2649d24687.set_2",
+      "record_selector": "ul.qKhqcj > li",
+      "required_kinds": [
+       "title",
+       "link"
+      ],
+      "fields": [
+       {
+        "key": "title",
+        "selector": "a",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "text",
+        "role": "title",
+        "votes": {
+         "for": 22,
+         "n": 22
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 0,
+        "prev_key": null
+       },
+       {
+        "key": "number",
+        "selector": "small",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 22,
+         "n": 22
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1,
+        "prev_key": null
+       },
+       {
+        "key": "link",
+        "selector": "a",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0,
+        "prev_key": null
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   }
+  ],
+  "records": []
+ }
+}

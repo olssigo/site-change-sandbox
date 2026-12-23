@@ -1,0 +1,898 @@
+{
+ "meta": {
+  "format": "olssigo-map",
+  "version": 4,
+  "id": "map_3694c957850f504a9a65222bfe575784",
+  "parent": "map_e3ed0802896252b8973133ce4a6260d0",
+  "saved_at": "2026-12-22T08:24:38.148Z",
+  "cause": {
+   "kind": "sdk_rescan"
+  },
+  "issued_at": "2026-12-22T08:24:37.929Z",
+  "made_by": {
+   "model": "hana",
+   "version": "1.2"
+  },
+  "sampling": {
+   "total": 48,
+   "inferred": 48,
+   "transferred": 0,
+   "skipped": 0,
+   "truncated": false
+  },
+  "options": {
+   "page_checks": true,
+   "cookie_recheck": false,
+   "save_query": true
+  },
+  "rules": {
+   "small_images": "none",
+   "constant_fields": false,
+   "action_fields": false,
+   "hidden_fields": false
+  },
+  "measured": "full",
+  "made": null,
+  "baseline": {
+   "units": {
+    "set_0": {
+     "record_count": 36,
+     "structure_hash": "93b92d6814ba",
+     "place": {
+      "x": 20,
+      "y": 697,
+      "w": 280,
+      "h": 3063,
+      "page_w": 1054,
+      "page_h": 4472
+     },
+     "fields": {
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "some",
+        "length": "short"
+       }
+      },
+      "number": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "text": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     }
+    },
+    "set_1": {
+     "record_count": 12,
+     "structure_hash": "e71387e8da96",
+     "place": {
+      "x": 300,
+      "y": 373,
+      "w": 734,
+      "h": 456,
+      "page_w": 1054,
+      "page_h": 4490
+     },
+     "fields": {
+      "identifier": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "status": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "date": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     },
+     "unrepaired_at": "2026-12-22T08:24:38.148Z"
+    },
+    "set_2": {
+     "record_count": 12,
+     "structure_hash": "5bb7af24b823",
+     "place": {
+      "x": 300,
+      "y": 312,
+      "w": 734,
+      "h": 1017,
+      "page_w": 1054,
+      "page_h": 4490
+     },
+     "fields": {
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "number": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       },
+       "label_hash": "1572a3434098"
+      },
+      "status": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "number_2": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": true,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_6": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_8": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_11": {
+       "match_rate": 0.9167,
+       "value_rate": 0.9167,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "category": {
+       "match_rate": 1.0,
+       "value_rate": 0.25,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "number_5": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_9": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_3": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": true,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_7": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_10": {
+       "match_rate": 0.9167,
+       "value_rate": 0.9167,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_4": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": true,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     },
+     "actions": {
+      "action": {
+       "match_rate": 1.0,
+       "label_hash": "063c9db5e3a8"
+      },
+      "action_2": {
+       "match_rate": 1.0,
+       "label_hash": "c137de95b85a"
+      },
+      "action_3": {
+       "match_rate": 1.0,
+       "label_hash": "d62648e19143"
+      }
+     },
+     "replaces": "269fef593e33.list_1"
+    }
+   }
+  }
+ },
+ "page": {
+  "key": "127.0.0.1:8103/minwon/list.do#2rrgr3r2x6rn",
+  "url": "http://127.0.0.1:8103/minwon/list.do",
+  "domain": "127.0.0.1:8103",
+  "checked_at": "2026-12-22T07:15:26.241Z",
+  "permission": {
+   "robots": {
+    "state": "allowed",
+    "disallowed": false,
+    "rule": "Allow: /",
+    "crawl_delay": null,
+    "checked_at": "2026-12-22T07:15:05.782Z"
+   },
+   "meta_robots": {
+    "noindex": false,
+    "nofollow": false
+   },
+   "x_robots_tag": {
+    "noindex": false,
+    "nofollow": false
+   }
+  },
+  "fetch": {
+   "status": 200,
+   "js_rendered": false,
+   "method": "raw_html_compare",
+   "raw_elements": 1918,
+   "rendered_elements": 1917,
+   "final_url": "http://127.0.0.1:8103/minwon/list.do",
+   "redirected": false,
+   "charset": "UTF-8"
+  },
+  "identity": {
+   "session": {
+    "required": false,
+    "method": "cookie_check_off"
+   },
+   "viewport": {
+    "width": 1054,
+    "height": 849
+   }
+  },
+  "network": {
+   "antibot": {
+    "detected": false,
+    "vendors": []
+   },
+   "proxy": {
+    "required": null,
+    "country": null,
+    "source": null
+   },
+   "rate": {
+    "delay_ms": null,
+    "source": null
+   }
+  },
+  "units": {
+   "set_0": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [],
+    "grew_on_scroll": false
+   },
+   "set_1": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": []
+   },
+   "set_2": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": []
+   }
+  }
+ },
+ "extract": {
+  "lists": [
+   {
+    "list_id": "list_0",
+    "key": "269fef593e33.list_0",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_0",
+      "key": "269fef593e33.set_0",
+      "record_selector": "li.tile.tile_row",
+      "required_kinds": [
+       "title",
+       "link"
+      ],
+      "fields": [
+       {
+        "key": "title",
+        "selector": "a.tile_title",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "text",
+        "role": "title",
+        "votes": {
+         "for": 36,
+         "n": 36
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "number",
+        "selector": "span.tile_meta",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 36,
+         "n": 36
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 2
+       },
+       {
+        "key": "text",
+        "selector": "span.tile_price",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "value",
+        "votes": {
+         "for": 16,
+         "n": 36
+        },
+        "margin": 0.5683,
+        "inferred": true,
+        "order": 1
+       },
+       {
+        "key": "link",
+        "selector": "a.tile_title",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   },
+   {
+    "list_id": "list_1",
+    "key": "269fef593e33.list_1",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_1",
+      "key": "269fef593e33.set_1",
+      "record_selector": "tbody > tr",
+      "required_kinds": [
+       "title",
+       "link"
+      ],
+      "fields": [
+       {
+        "key": "identifier",
+        "selector": "td:nth-child(1)",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "id",
+        "role": "value",
+        "votes": {
+         "for": 10,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 0,
+        "prev_key": null
+       },
+       {
+        "key": "title",
+        "selector": "a.subject3",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "text",
+        "role": "title",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1,
+        "prev_key": null
+       },
+       {
+        "key": "status",
+        "selector": "td:nth-child(3)",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "status",
+        "role": "value",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 2,
+        "prev_key": null
+       },
+       {
+        "key": "date",
+        "selector": "td:nth-child(4)",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "date",
+        "role": "value",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 0.9999,
+        "inferred": true,
+        "order": 3,
+        "prev_key": null
+       },
+       {
+        "key": "number",
+        "selector": "td:nth-child(5)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 4,
+        "prev_key": null
+       },
+       {
+        "key": "link",
+        "selector": "a.subject3",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 1,
+        "prev_key": null
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   },
+   {
+    "list_id": "list_2",
+    "key": "ce0105b32369.list_2",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_2",
+      "key": "ce0105b32369.set_2",
+      "record_selector": "div.photo_box",
+      "required_kinds": [
+       "title",
+       "link"
+      ],
+      "fields": [
+       {
+        "key": "title",
+        "selector": "h3.photo_tit",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "text",
+        "role": "title",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 2,
+        "prev_key": null
+       },
+       {
+        "key": "number",
+        "selector": "span.no",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "label_selector": "span.tag",
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 9,
+         "n": 11
+        },
+        "margin": 0.9984,
+        "inferred": true,
+        "order": 3,
+        "prev_key": null
+       },
+       {
+        "key": "status",
+        "selector": "span.tag",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "status",
+        "role": "value",
+        "votes": {
+         "for": 8,
+         "n": 9
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 4,
+        "prev_key": null
+       },
+       {
+        "key": "number_2",
+        "selector": "span.when > span.ob > span:nth-child(1)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 10,
+         "n": 10
+        },
+        "margin": 0.9875,
+        "inferred": true,
+        "order": 5,
+        "prev_key": null
+       },
+       {
+        "key": "number_6",
+        "selector": "span:nth-child(9)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": 0.9931,
+        "inferred": true,
+        "order": 9,
+        "prev_key": null
+       },
+       {
+        "key": "number_8",
+        "selector": "span.count > span.ob > span:nth-child(1)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 7,
+         "n": 11
+        },
+        "margin": 0.8175,
+        "inferred": true,
+        "order": 11,
+        "prev_key": null
+       },
+       {
+        "key": "number_11",
+        "selector": "span.count > span.ob > span:nth-child(5)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 11,
+         "n": 11
+        },
+        "margin": 0.9897,
+        "inferred": true,
+        "order": 14,
+        "prev_key": null
+       },
+       {
+        "key": "category",
+        "selector": "span.ribbon",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "category",
+        "role": "value",
+        "votes": {
+         "for": 2,
+         "n": 3
+        },
+        "margin": 0.9995,
+        "inferred": true,
+        "order": 0,
+        "prev_key": null
+       },
+       {
+        "key": "number_5",
+        "selector": "span:nth-child(7)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 9,
+         "n": 9
+        },
+        "margin": 0.8401,
+        "inferred": true,
+        "order": 8,
+        "prev_key": null
+       },
+       {
+        "key": "number_9",
+        "selector": "span.count > span.ob > span:nth-child(3)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 5,
+         "n": 5
+        },
+        "margin": 0.98,
+        "inferred": true,
+        "order": 12,
+        "prev_key": null
+       },
+       {
+        "key": "number_3",
+        "selector": "span.when > span.ob > span:nth-child(4)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "rank",
+        "role": "value",
+        "votes": null,
+        "margin": 0.5174,
+        "inferred": true,
+        "order": 6,
+        "prev_key": null
+       },
+       {
+        "key": "number_7",
+        "selector": "span:nth-child(10)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 4,
+         "n": 4
+        },
+        "margin": 0.9951,
+        "inferred": true,
+        "order": 10,
+        "prev_key": null
+       },
+       {
+        "key": "number_10",
+        "selector": "span.count > span.ob > span:nth-child(4)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9474,
+        "inferred": true,
+        "order": 13,
+        "prev_key": null
+       },
+       {
+        "key": "number_4",
+        "selector": "span:nth-child(6)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9141,
+        "inferred": true,
+        "order": 7,
+        "prev_key": null
+       },
+       {
+        "key": "link",
+        "selector": "a.photo_link",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 1,
+        "prev_key": null
+       }
+      ],
+      "headings": [],
+      "actions": [
+       {
+        "key": "action",
+        "selector": "span.blind",
+        "href_selector": null,
+        "off": false
+       },
+       {
+        "key": "action_2",
+        "selector": "button.btn_ghost:nth-child(1)",
+        "href_selector": null,
+        "off": false
+       },
+       {
+        "key": "action_3",
+        "selector": "button.btn_ghost:nth-child(2)",
+        "href_selector": null,
+        "off": false
+       }
+      ],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   }
+  ],
+  "records": []
+ }
+}

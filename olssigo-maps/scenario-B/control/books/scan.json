@@ -1,0 +1,1098 @@
+{
+ "meta": {
+  "format": "olssigo-map",
+  "version": 4,
+  "id": "map_48065c1c85ed5a238821734218ecfa08",
+  "parent": null,
+  "saved_at": "2026-12-22T07:18:05.398Z",
+  "cause": {
+   "kind": "extract"
+  },
+  "issued_at": "2026-12-22T07:18:05.095Z",
+  "made_by": {
+   "model": "hana",
+   "version": "1.2"
+  },
+  "sampling": {
+   "total": 55,
+   "inferred": 55,
+   "transferred": 0,
+   "skipped": 0,
+   "truncated": false
+  },
+  "options": {
+   "page_checks": true,
+   "cookie_recheck": false,
+   "save_query": true
+  },
+  "rules": {
+   "small_images": "none",
+   "constant_fields": false,
+   "action_fields": false,
+   "hidden_fields": false
+  },
+  "measured": "full",
+  "made": {
+   "collected_at": "2026-12-22T07:17:58.462Z",
+   "settled": true,
+   "truncated": false,
+   "node_count": 1060
+  },
+  "baseline": {
+   "units": {
+    "set_0": {
+     "record_count": 17,
+     "structure_hash": "89742595fe9c",
+     "place": {
+      "x": 20,
+      "y": 1763,
+      "w": 1014,
+      "h": 4174,
+      "page_w": 1664,
+      "page_h": 7603
+     },
+     "fields": {
+      "image": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "size": "avatar",
+       "same_in_all": false
+      },
+      "name": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "date": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       },
+       "label_hash": "ac8f8b9a1806"
+      },
+      "body": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "long"
+       }
+      },
+      "image_2": {
+       "match_rate": 0.4118,
+       "value_rate": 0.4118,
+       "size": null,
+       "same_in_all": false
+      },
+      "name_2": {
+       "match_rate": 0.4118,
+       "value_rate": 0.4118,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "date_2": {
+       "match_rate": 0.4118,
+       "value_rate": 0.4118,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "body_2": {
+       "match_rate": 0.4118,
+       "value_rate": 0.4118,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "long"
+       }
+      },
+      "image_3": {
+       "match_rate": 0.1765,
+       "value_rate": 0.1765,
+       "size": null,
+       "same_in_all": false
+      },
+      "date_3": {
+       "match_rate": 0.1765,
+       "value_rate": 0.1765,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "text_3": {
+       "match_rate": 0.1765,
+       "value_rate": 0.1765,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "body_3": {
+       "match_rate": 0.1765,
+       "value_rate": 0.1765,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "long"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     },
+     "actions": {
+      "action": {
+       "match_rate": 0.625,
+       "label_hash": "5782b18687e6"
+      },
+      "action_2": {
+       "match_rate": 0.1875
+      },
+      "action_3": {
+       "match_rate": 0.0625
+      }
+     }
+    },
+    "set_1": {
+     "record_count": 31,
+     "structure_hash": "5393d94065f8",
+     "place": {
+      "x": 20,
+      "y": 1763,
+      "w": 1014,
+      "h": 4174,
+      "page_w": 1664,
+      "page_h": 7603
+     },
+     "fields": {
+      "image": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "size": "avatar",
+       "same_in_all": false
+      },
+      "name": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "date": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       },
+       "label_hash": "ac8f8b9a1806"
+      },
+      "body": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "mid"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     },
+     "actions": {
+      "action": {
+       "match_rate": 1.0,
+       "label_hash": "5782b18687e6"
+      }
+     }
+    },
+    "set_2": {
+     "record_count": 24,
+     "structure_hash": "f8976ad29838",
+     "place": {
+      "x": 20,
+      "y": 784,
+      "w": 1644,
+      "h": 831,
+      "page_w": 1664,
+      "page_h": 7603
+     },
+     "fields": {
+      "image": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "size": "larger",
+       "same_in_all": false
+      },
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "date": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     }
+    },
+    "set_3": {
+     "record_count": 10,
+     "structure_hash": "d000761f541a",
+     "place": {
+      "x": 21,
+      "y": 301,
+      "w": 1012,
+      "h": 380,
+      "page_w": 1664,
+      "page_h": 7603
+     },
+     "fields": {
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "mid"
+       }
+      },
+      "name": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "number": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "number_2": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "most",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     }
+    },
+    "set_4": {
+     "record_count": 5,
+     "structure_hash": "eedf3a778bb0",
+     "place": {
+      "x": 557,
+      "y": 6676,
+      "w": 174,
+      "h": 162,
+      "page_w": 1664,
+      "page_h": 7603
+     },
+     "fields": {
+      "text": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "title": {
+       "match_rate": 1.0,
+       "value_rate": 1.0,
+       "same_in_all": false,
+       "shape": {
+        "digits": "none",
+        "length": "short"
+       }
+      },
+      "link": {
+       "match_rate": 1.0,
+       "value_rate": 1.0
+      }
+     }
+    }
+   }
+  }
+ },
+ "page": {
+  "key": "127.0.0.1:8108/books#v6q6ramlxjkc",
+  "url": "http://127.0.0.1:8108/books",
+  "domain": "127.0.0.1:8108",
+  "checked_at": "2026-12-22T07:17:58.446Z",
+  "permission": {
+   "robots": {
+    "state": "allowed",
+    "disallowed": false,
+    "rule": "Allow: /",
+    "crawl_delay": null,
+    "checked_at": "2026-12-22T07:17:58.447Z"
+   },
+   "meta_robots": {
+    "noindex": false,
+    "nofollow": false
+   },
+   "x_robots_tag": {
+    "noindex": false,
+    "nofollow": false
+   }
+  },
+  "fetch": {
+   "status": 200,
+   "final_url": "http://127.0.0.1:8108/books",
+   "redirected": false,
+   "charset": "UTF-8",
+   "js_rendered": false,
+   "method": "raw_html_compare",
+   "raw_elements": 1198,
+   "rendered_elements": 1197
+  },
+  "identity": {
+   "viewport": {
+    "width": 1054,
+    "height": 849
+   },
+   "session": {
+    "required": false,
+    "method": "cookie_check_off"
+   }
+  },
+  "network": {
+   "antibot": {
+    "detected": false,
+    "vendors": []
+   },
+   "proxy": {
+    "required": null,
+    "country": null,
+    "source": null
+   },
+   "rate": {
+    "delay_ms": null,
+    "source": null
+   }
+  },
+  "units": {
+   "set_0": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [],
+    "grew_on_scroll": false
+   },
+   "set_1": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [],
+    "grew_on_scroll": false
+   },
+   "set_2": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [],
+    "grew_on_scroll": false
+   },
+   "set_3": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [],
+    "grew_on_scroll": false
+   },
+   "set_4": {
+    "js_rendered": false,
+    "session_required": false,
+    "in_raw_html": true,
+    "raw_missing_fields": [],
+    "grew_on_scroll": false
+   }
+  }
+ },
+ "extract": {
+  "lists": [
+   {
+    "list_id": "list_0",
+    "key": "6f255eac4843.list_0",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_0",
+      "key": "6f255eac4843.set_0",
+      "record_selector": "ol.wp-block-nb-c-list > li.wp-block-nb-comment",
+      "required_kinds": [
+       "link",
+       "image"
+      ],
+      "fields": [
+       {
+        "key": "image",
+        "selector": "img.wp-block-nb-c-face",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "name",
+        "selector": "b",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "value",
+        "votes": {
+         "for": 17,
+         "n": 17
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1
+       },
+       {
+        "key": "date",
+        "selector": "time",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "label_selector": "span",
+        "subtype": "date",
+        "role": "value",
+        "votes": {
+         "for": 17,
+         "n": 17
+        },
+        "margin": 0.9999,
+        "inferred": true,
+        "order": 3
+       },
+       {
+        "key": "body",
+        "selector": "div.wp-block-nb-c-text > p",
+        "type": "TEXT",
+        "attr": "md",
+        "many": true,
+        "is_hidden": false,
+        "subtype": null,
+        "role": "body",
+        "votes": {
+         "for": 29,
+         "n": 29
+        },
+        "margin": null,
+        "inferred": true,
+        "order": 4
+       },
+       {
+        "key": "image_2",
+        "selector": "ol.wp-block-nb-c-children > li.wp-block-nb-comment > article > footer.wp-block-nb-c-meta > div.wp-block-nb-c-author > img.wp-block-nb-c-face",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 5
+       },
+       {
+        "key": "name_2",
+        "selector": "ol.wp-block-nb-c-children > li.wp-block-nb-comment > article > footer.wp-block-nb-c-meta > div.wp-block-nb-c-author > b",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "value",
+        "votes": {
+         "for": 5,
+         "n": 5
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 6
+       },
+       {
+        "key": "date_2",
+        "selector": "ol.wp-block-nb-c-children > li.wp-block-nb-comment > article > footer.wp-block-nb-c-meta > div.wp-block-nb-c-when > a > time",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "label_selector": "ol.wp-block-nb-c-children > li.wp-block-nb-comment > article > footer.wp-block-nb-c-meta > div.wp-block-nb-c-author > span",
+        "subtype": "date",
+        "role": "value",
+        "votes": {
+         "for": 6,
+         "n": 6
+        },
+        "margin": 0.9999,
+        "inferred": true,
+        "order": 7
+       },
+       {
+        "key": "body_2",
+        "selector": "ol.wp-block-nb-c-children > li.wp-block-nb-comment > article > div.wp-block-nb-c-text > p",
+        "type": "TEXT",
+        "attr": "md",
+        "many": true,
+        "is_hidden": false,
+        "subtype": null,
+        "role": "body",
+        "votes": {
+         "for": 12,
+         "n": 12
+        },
+        "margin": null,
+        "inferred": true,
+        "order": 8
+       },
+       {
+        "key": "image_3",
+        "selector": "ol.wp-block-nb-c-children > li.wp-block-nb-comment > ol.wp-block-nb-c-children > li.wp-block-nb-comment > article > footer.wp-block-nb-c-meta > div.wp-block-nb-c-author > img.wp-block-nb-c-face",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 9
+       },
+       {
+        "key": "date_3",
+        "selector": "ol.wp-block-nb-c-children > li.wp-block-nb-comment > ol.wp-block-nb-c-children > li.wp-block-nb-comment > article > footer.wp-block-nb-c-meta > div.wp-block-nb-c-when > a > time",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "label_selector": "ol.wp-block-nb-c-children > li.wp-block-nb-comment > ol.wp-block-nb-c-children > li.wp-block-nb-comment > article > footer.wp-block-nb-c-meta > div.wp-block-nb-c-author > span",
+        "subtype": "date",
+        "role": "value",
+        "votes": null,
+        "margin": 1.0,
+        "inferred": true,
+        "order": 11
+       },
+       {
+        "key": "text_3",
+        "selector": "ol.wp-block-nb-c-children > li.wp-block-nb-comment > ol.wp-block-nb-c-children > li.wp-block-nb-comment > article > footer.wp-block-nb-c-meta > div.wp-block-nb-c-author > b",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "value",
+        "votes": null,
+        "margin": 1.0,
+        "inferred": true,
+        "order": 10
+       },
+       {
+        "key": "body_3",
+        "selector": "ol.wp-block-nb-c-children > li.wp-block-nb-comment > ol.wp-block-nb-c-children > li.wp-block-nb-comment > article > div.wp-block-nb-c-text > p",
+        "type": "TEXT",
+        "attr": "md",
+        "many": true,
+        "is_hidden": false,
+        "subtype": null,
+        "role": "body",
+        "votes": {
+         "for": 3,
+         "n": 3
+        },
+        "margin": null,
+        "inferred": true,
+        "order": 12
+       },
+       {
+        "key": "link",
+        "selector": "a:nth-child(1)",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 2
+       }
+      ],
+      "headings": [],
+      "actions": [
+       {
+        "key": "action",
+        "selector": "a.wp-block-nb-c-reply",
+        "href_selector": "a.wp-block-nb-c-reply",
+        "off": false
+       },
+       {
+        "key": "action_2",
+        "selector": "ol.wp-block-nb-c-children > li.wp-block-nb-comment > article > a.wp-block-nb-c-reply",
+        "href_selector": "ol.wp-block-nb-c-children > li.wp-block-nb-comment > article > a.wp-block-nb-c-reply",
+        "off": false
+       },
+       {
+        "key": "action_3",
+        "selector": "ol.wp-block-nb-c-children > li.wp-block-nb-comment > ol.wp-block-nb-c-children > li.wp-block-nb-comment > article > a.wp-block-nb-c-reply",
+        "href_selector": "ol.wp-block-nb-c-children > li.wp-block-nb-comment > ol.wp-block-nb-c-children > li.wp-block-nb-comment > article > a.wp-block-nb-c-reply",
+        "off": false
+       }
+      ],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   },
+   {
+    "list_id": "list_1",
+    "key": "6f255eac4843.list_1",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_1",
+      "key": "6f255eac4843.set_1",
+      "record_selector": "article",
+      "required_kinds": [
+       "link",
+       "image"
+      ],
+      "fields": [
+       {
+        "key": "image",
+        "selector": "img.wp-block-nb-c-face",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "name",
+        "selector": "b",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "value",
+        "votes": {
+         "for": 27,
+         "n": 27
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1
+       },
+       {
+        "key": "date",
+        "selector": "time",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "label_selector": "span",
+        "subtype": "date",
+        "role": "value",
+        "votes": {
+         "for": 25,
+         "n": 25
+        },
+        "margin": 0.9999,
+        "inferred": true,
+        "order": 3
+       },
+       {
+        "key": "body",
+        "selector": "div.wp-block-nb-c-text > p",
+        "type": "TEXT",
+        "attr": "md",
+        "is_hidden": false,
+        "subtype": null,
+        "role": "body",
+        "votes": {
+         "for": 29,
+         "n": 29
+        },
+        "margin": null,
+        "inferred": true,
+        "order": 4
+       },
+       {
+        "key": "link",
+        "selector": "a:nth-child(1)",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 2
+       }
+      ],
+      "headings": [],
+      "actions": [
+       {
+        "key": "action",
+        "selector": "a.wp-block-nb-c-reply",
+        "href_selector": "a.wp-block-nb-c-reply",
+        "off": false
+       }
+      ],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   },
+   {
+    "list_id": "list_2",
+    "key": "6f255eac4843.list_2",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_2",
+      "key": "6f255eac4843.set_2",
+      "record_selector": "div.wp-block-tile",
+      "required_kinds": [
+       "title",
+       "link",
+       "image"
+      ],
+      "fields": [
+       {
+        "key": "image",
+        "selector": "img.wp-block-tile-img",
+        "type": "IMAGE",
+        "attr": "src",
+        "is_hidden": false,
+        "subtype": "image",
+        "role": "value",
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "title",
+        "selector": "a.wp-block-tile-title",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "text",
+        "role": "title",
+        "votes": {
+         "for": 24,
+         "n": 24
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1
+       },
+       {
+        "key": "date",
+        "selector": "span.wp-block-tile-price",
+        "type": "DATE",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "date",
+        "role": "value",
+        "votes": {
+         "for": 24,
+         "n": 24
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 2
+       },
+       {
+        "key": "number",
+        "selector": "span.wp-block-tile-meta",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 24,
+         "n": 24
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 3
+       },
+       {
+        "key": "link",
+        "selector": "a.wp-block-tile-title",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 1
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   },
+   {
+    "list_id": "list_3",
+    "key": "6f255eac4843.list_3",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_3",
+      "key": "6f255eac4843.set_3",
+      "record_selector": "tbody > tr",
+      "required_kinds": [
+       "title",
+       "link"
+      ],
+      "fields": [
+       {
+        "key": "title",
+        "selector": "a.entry-title",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "text",
+        "role": "title",
+        "votes": {
+         "for": 10,
+         "n": 10
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "name",
+        "selector": "td:nth-child(2)",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "value",
+        "votes": {
+         "for": 10,
+         "n": 10
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 1
+       },
+       {
+        "key": "number",
+        "selector": "td:nth-child(3)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 6,
+         "n": 6
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 2
+       },
+       {
+        "key": "number_2",
+        "selector": "td:nth-child(4)",
+        "type": "NUMBER",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "quantity",
+        "role": "value",
+        "votes": {
+         "for": 4,
+         "n": 4
+        },
+        "margin": 1.0,
+        "inferred": true,
+        "order": 3
+       },
+       {
+        "key": "link",
+        "selector": "a.entry-title",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 0
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   },
+   {
+    "list_id": "list_4",
+    "key": "6f255eac4843.list_4",
+    "list_selector": null,
+    "instance_key": null,
+    "block": false,
+    "headers": [],
+    "paginations": [],
+    "sets": [
+     {
+      "set_id": "set_4",
+      "key": "6f255eac4843.set_4",
+      "record_selector": "ul.wp-block-recentcomments > li",
+      "required_kinds": [
+       "title",
+       "link"
+      ],
+      "fields": [
+       {
+        "key": "text",
+        "selector": "span.wp-block-comment-author-link",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "value",
+        "votes": null,
+        "margin": 0.9969,
+        "inferred": true,
+        "order": 0
+       },
+       {
+        "key": "title",
+        "selector": "a",
+        "type": "TEXT",
+        "attr": "text",
+        "is_hidden": false,
+        "subtype": "name",
+        "role": "title",
+        "votes": null,
+        "margin": 0.9786,
+        "inferred": true,
+        "order": 1
+       },
+       {
+        "key": "link",
+        "selector": "a",
+        "type": "URL",
+        "attr": "href",
+        "is_hidden": false,
+        "subtype": null,
+        "role": null,
+        "votes": null,
+        "margin": null,
+        "inferred": true,
+        "order": 1
+       }
+      ],
+      "headings": [],
+      "actions": [],
+      "name": null,
+      "renamed": false,
+      "off": false
+     }
+    ]
+   }
+  ],
+  "records": []
+ }
+}
